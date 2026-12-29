@@ -1,0 +1,118 @@
+{
+  "repository": "openRubyRA",
+  "artifact_count": 28,
+  "sha256": {
+    "simulator/v5_mechanistic_pkpd_qsp.py": {
+      "sha256": "3b150fc74c7d00d445876e746d3bf41a4d1f3b7e4bb43f23730d020ec08fd402",
+      "bytes": 24541
+    },
+    "simulator/validation/v5_blinded_holdout_predictions_LOCKED.csv": {
+      "sha256": "a814a0a6fd1923af1fe1f3bb5a38fc6c3f7743531f0cbfbdf44f93a80f6e913b",
+      "bytes": 948
+    },
+    "simulator/validation/V5_EXTERNAL_HOLDOUT_LOCK.json": {
+      "sha256": "a786c72c16d8e7eee080d17087a122f913e6310e39ebb5aa1103318c9d44a82d",
+      "bytes": 4218
+    },
+    "simulator/validation/v5_external_holdout_trial_comparison.csv": {
+      "sha256": "ab59fa8e3ab500093cf8c39c37c216119a2218349c1f06d6c2df37b07f292110",
+      "bytes": 1794
+    },
+    "simulator/validation/v5_external_holdout_error_summary.csv": {
+      "sha256": "51be2ff78dd29ce238483cb5b39510f71e2d6893eb607282333506ad880fabf7",
+      "bytes": 406
+    },
+    "simulator/validation/V5_VALIDATION_GATE_STATUS.json": {
+      "sha256": "ba889409ec000d414abe08f3380b95cdf175f8dbc18585fb4162f583fbb8beb0",
+      "bytes": 1926
+    },
+    "audit_evidence/v3_calibrated_qsp.py": {
+      "sha256": "c391f729b4eef9db2397520b2b4708a3f705804ba89155a50f9e52cea46b2d0e",
+      "bytes": 11105
+    },
+    "audit_evidence/v4_mechanistic_pkpd_qsp.py": {
+      "sha256": "c113119b6eaa0081d90992016e2e3b53e95297e6abd318c3d294a2e465cf0004",
+      "bytes": 18172
+    },
+    "audit_evidence/v4_blinded_holdout_predictions_LOCKED.csv": {
+      "sha256": "ccb32dba197868aec2c6772d1704713119df6d5d2252962e555440c666c4b242",
+      "bytes": 743
+    },
+    "audit_evidence/V4_EXTERNAL_HOLDOUT_LOCK.json": {
+      "sha256": "68d3c1803a91f52094f2a3be199a4ac715426453f25d76d9132002b1ab0bf8fb",
+      "bytes": 3664
+    },
+    "audit_evidence/V4_VALIDATION_GATE_STATUS.json": {
+      "sha256": "d71735b8071c80ce8e080438c65af4fdfe59f48914670fb43ba9c1e51aa93c58",
+      "bytes": 1438
+    },
+    "audit_evidence/flexible_vina_reaudit.csv": {
+      "sha256": "1013166390d3c4c39dae3d79fb8efaddaf8d96939d1d54e95d21882085e74a82",
+      "bytes": 330
+    },
+    "audit_evidence/final2_falsification_ablations.csv": {
+      "sha256": "054696d04b7d15b33eff8b30b630e386a736e71691a8c652a299603489a10dc4",
+      "bytes": 1163
+    },
+    "governance/PERMANENT_CLINICAL_TRIAL_QUARANTINE_REGISTRY.json": {
+      "sha256": "4be51a1a78c242ab90dbbbfbd4c80891cc593d68639bb5349f8371124d7d6894",
+      "bytes": 27204
+    },
+    "papers/OpenRubyPaperOfficial.md": {
+      "sha256": "1d0eb042003cd91bfcee947c856973bed8812d00a713bef2973c04b7260f771d",
+      "bytes": 40173
+    },
+    "papers/OpenRubyPaperOfficial.pdf": {
+      "sha256": "d8cb8c8d5e753f55ca85aa17b14d22ea0511da08b168ed91f3d3e3893cacf24d",
+      "bytes": 3538594
+    },
+    "papers/OpenRubyPaperFalsification.md": {
+      "sha256": "0c3369dc678236524923b1176f7f4d735a46ef559269da6a8e41bb464d473639",
+      "bytes": 30706
+    },
+    "papers/OpenRubyPaperFalsification.pdf": {
+      "sha256": "fbc68a8e0994f0ee5270e20e789e33d5ce48592c1eafc182099ecdabca4716ba",
+      "bytes": 2128304
+    },
+    "papers/figures/fig1_ra_joint_tissue_architecture.png": {
+      "sha256": "dff9a88fa5cf34d22afce643ce2eb1e0af2b6ec24e0e24441188658c7cdc2104",
+      "bytes": 711437
+    },
+    "papers/figures/fig2_v5_mechanistic_pkpd_dynamics.png": {
+      "sha256": "5d75d47bfe8f82dcf5d7153a2d13be7350ba61049dee46819c9450aa40cc3b23",
+      "bytes": 766217
+    },
+    "papers/figures/fig3_v5_untouched_external_validation.png": {
+      "sha256": "dd8d86a175942ded74a7a71cced616d7047273ba6b8d89b75a0bd6e43e113add",
+      "bytes": 829450
+    },
+    "papers/figures/fig4_v5_therapeutic_design_envelope.png": {
+      "sha256": "0725e1d1423186d652a0d64b901a5d08c0c86b855fe2d26a2188ecfa1e77c3bd",
+      "bytes": 481646
+    },
+    "papers/figures/figF1_evolution_of_failures_v1_to_v5.png": {
+      "sha256": "5ff1bdec659f1d93c9ed3217591d3e1f867f9445574962a6d1c1c80a92febc15",
+      "bytes": 251608
+    },
+    "papers/figures/figF2_docking_selectivity_and_final2_collapse.png": {
+      "sha256": "716207e43296d09261f74ff4c8150753af08098c39a248f35b620ac30b9e6615",
+      "bytes": 283983
+    },
+    "papers/figures/figF3_leakage_timeline_and_quarantine_audit.png": {
+      "sha256": "18d9fec05303df43c168f8ee09b74df07b34cb25583119ff50c36955a51dc629",
+      "bytes": 365180
+    },
+    "papers/figures/figF4_mineral_prodrug_and_denosumab_audit.png": {
+      "sha256": "a1f01b161cd512c1411f87bc10155c5406e5ba908c2bbd8c662b61a90c96b45e",
+      "bytes": 358104
+    },
+    "reproducibility/verified_references_bib.json": {
+      "sha256": "ab3b865ef845702e4de27b7c7817c7260a188c2c95fc7fb90e10c495fdc2fafb",
+      "bytes": 17610
+    },
+    "reproducibility/compile_manuscripts_to_pdf.py": {
+      "sha256": "51c99727d04b0b288875817764952a5b9d3fb5da8b1d9f010ae0b2a0b02e3d75",
+      "bytes": 21481
+    }
+  }
+}

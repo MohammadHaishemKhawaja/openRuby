@@ -1,0 +1,6 @@
+nct_id,trial_name,pred_das28_pct_drop,pred_acr50_pct,pred_erosion_inhib_vs_pbo_pct,pred_jsn_inhib_vs_pbo_pct,pred_das28_remission_pct,pred_pbo_remission_pct,max_mass_rel_err
+NCT00195702,"DE019 (Adalimumab 40 mg SC Q2W + MTX, W52)",52.3,75.2,67.2,74.2,36.0,0.0,3.70008550547667e-15
+NCT01519791,"C-OPERA (Certolizumab Pegol 200 mg SC Q2W + MTX, W52)",54.3,76.8,69.4,75.8,56.8,0.0,4.9045343917829046e-15
+NCT01061736,"MOBILITY (Sarilumab 200 mg SC Q2W + MTX, W52)",54.8,79.6,72.4,79.6,48.0,0.0,5.431704468921653e-15
+NCT00847613,"ORAL Scan (Tofacitinib 5 mg PO BID + MTX, M6/M12)",44.8,50.8,51.1,57.3,13.6,0.0,1.2734311971220411e-13
+NCT00122382,"AGREE (Abatacept 10 mg/kg IV Q4W + MTX, Y1)",51.1,70.4,56.5,64.5,23.6,0.0,3.315064878690811e-15

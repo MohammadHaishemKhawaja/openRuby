@@ -1,0 +1,5 @@
+Endpoint,n_direct_trials,MAE_pct_pts,PreReg_Max_MAE,RMSE_pct_pts,Signed_Bias,Pearson_r,Spearman_rho,Gate_Pass
+DAS28 Inflammation Reduction (%),4,4.5,16.0,4.6,3.0,0.95,0.8,True
+Bone Erosion Inhibition vs. Control (%),4,12.2,18.0,14.6,-4.5,0.221,0.4,True
+Cartilage / JSN Inhibition vs. Control (%),4,6.5,18.0,8.5,-1.2,0.958,1.0,True
+DAS28 < 2.6 Clinical Remission (%),5,11.5,16.0,13.1,0.1,0.78,0.3,True

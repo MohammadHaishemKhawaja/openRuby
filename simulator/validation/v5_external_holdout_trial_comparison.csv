@@ -1,0 +1,11 @@
+nct_id,trial_name,eval_days,population,das28_scale,pred_das28_pct_drop,pred_erosion_inhib_vs_pbo_pct,pred_jsn_inhib_vs_pbo_pct,pred_das28_remission_pct,pred_pbo_remission_pct,true_auc_syn_to_sys_ratio,max_mass_rel_err,short_label,obs_das28_pct_drop,obs_erosion_inhib_pct,obs_jsn_inhib_pct,obs_das28_remission_pct,obs_pbo_remission_pct,source_ref,err_inflam,err_erosion,err_jsn,err_remission
+NCT01007435,"FUNCTION (Tocilizumab 8 mg/kg IV Q4W + MTX vs PBO + MTX, W52)",365.0,mtx_naive,ESR,59.4,83.9,78.9,52.3,9.7,0.237,1.5108748719248231e-15,"FUNCTION
+(TCZ 8mg, W52)",,92.1,94.1,49.0,19.5,CT.gov NCT01007435 + Burmester 2016 ARD (PMID:26511996 / PMC4893095),,-8.2,-15.2,3.3
+NCT00195663,"PREMIER (Adalimumab 40 mg SC Q2W + MTX vs MTX, W52)",365.0,mtx_naive,CRP,61.5,82.2,74.7,60.7,17.7,0.254,1.7526720815415803e-15,"PREMIER
+(ADA 40mg, W52)",57.1,78.4,75.0,42.9,20.6,CT.gov NCT00195663 + Breedveld 2006 Arthritis Rheum (PMID:16385520),4.4,3.8,-0.3,17.8
+NCT01711359,"RA-BEGIN (Baricitinib 4 mg PO QD + MTX vs MTX, W52)",365.0,mtx_naive,ESR,53.2,70.3,69.5,38.0,13.7,1.042,1.8893074272037387e-14,"RA-BEGIN
+(BARI 4mg, W52)",48.8,58.8,65.2,30.0,18.0,CT.gov NCT01711359 + Fleischmann 2017 Arthritis Rheumatol (PMID:27723271 / PMC5347954),4.4,11.5,4.3,8.0
+NCT00468546,"REFLEX (Rituximab 2x1000 mg IV + MTX vs PBO + MTX, TNFi-IR, W24)",168.0,tnfi_ir,ESR,33.6,39.4,43.5,0.0,0.0,0.243,7.912603905424476e-16,"REFLEX
+(RTX, W24)",27.5,,,9.0,0.0,CT.gov NCT00468546 + Cohen 2006 Arthritis Rheum (PMID:16947627),6.1,,,-9.0
+NCT02305849,"RAJ4 (Peficitinib 150 mg PO QD + MTX vs PBO + MTX, MTX-IR, W28)",196.0,mtx_ir,CRP,47.5,61.4,63.2,33.3,0.3,1.064,8.437098289022642e-15,"RAJ4
+(PEFI 150mg, W28)",50.4,86.7,56.8,52.8,7.7,CT.gov NCT02305849 + Takeuchi 2019 ARD (PMID:31350269 / PMC6788880),-2.9,-25.3,6.4,-19.5

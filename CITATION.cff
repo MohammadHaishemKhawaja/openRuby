@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "OpenRubyRA: First-Principles Mechanistic Quantitative Systems Pharmacology of Rheumatoid Arthritis Joint Destruction (v5 Validated Simulator & v1–v4 Falsification Record)"
+message: "If you use the OpenRuby v5 RA QSP simulator, anti-leakage clinical trial quarantine framework, or companion falsification audit, please cite this repository."
+type: software
+authors:
+  - name: "OpenRuby RA QSP Initiative"
+date-released: "2026-12-28"
+version: "5.0.0"
+license: MIT
+keywords:
+  - rheumatoid arthritis
+  - quantitative systems pharmacology
+  - pharmacokinetics
+  - osteoimmunology
+  - blinded external validation
+  - scientific falsification
+  - reproducibility

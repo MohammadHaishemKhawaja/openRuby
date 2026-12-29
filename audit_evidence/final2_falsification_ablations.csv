@@ -1,0 +1,8 @@
+Ablation,M24_erosion_change_pct_median,M36_erosion_change_pct_median,M24_osteoblast_pct_BL,M30_CTX_rebound_pct,M24_cartilage_delta_pts,M36_cartilage_delta_pts,M36_synovitis_pct_BL,M24_DAS28_remission_pct,G1_Auto,G2_Eros,G3_BoneRegen,G4_CartRegen,ALL_4_PASS
+"FINAL_2 As-Claimed (All Bugs Active, seed=142)",-0.66,-4.52,161.0,-44.9,0.15,0.93,58.3,41.6,True,True,True,True,True
+Fix ONLY #1: Paired Seed (seed=42),-0.89,-5.03,161.0,-45.1,0.02,0.72,58.2,39.0,True,True,True,True,True
+Fix ONLY #2: Remove D_local<=2.5 Shielding (True 1.8x Clr),1.82,-0.06,148.9,-37.9,-1.02,-1.14,64.2,26.4,True,False,False,False,False
+"Fix ONLY #3: Use Docstring Hill (n=2.2, K=0.52 vs Code n=4.0)",-0.89,-5.03,161.0,-45.1,-1.14,-2.08,58.2,39.0,True,True,True,False,False
+Fix ONLY #4: Separate PK for Oral Y1R & IA Anti-ROR2 VHH,-0.26,-2.91,158.6,-41.0,-0.26,-0.02,58.2,39.0,True,True,True,False,False
+Fix ONLY #5: Stationary Baseline (Remove Untreated Drift),0.96,-2.03,163.3,-45.9,-1.12,-0.89,54.6,18.6,False,False,True,False,False
+Fix ALL 5 Bugs Simultaneously (Still Assuming 100% Cleavable Bioavail),3.97,4.75,148.0,-34.3,-2.75,-5.38,63.0,8.0,False,False,False,False,False

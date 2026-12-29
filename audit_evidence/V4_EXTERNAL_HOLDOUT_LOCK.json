@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-12-28T08:12:15.384119+00:00",
+  "status": "PRE_UNBLINDING_IMMUTABLE_LOCK",
+  "simulator_path": "e:\\workFolder6\\research6_first_principles_ra\\v4_validated_pipeline\\v4_mechanistic_pkpd_qsp.py",
+  "simulator_sha256": "c113119b6eaa0081d90992016e2e3b53e95297e6abd318c3d294a2e465cf0004",
+  "predictions_csv_path": "e:\\workFolder6\\research6_first_principles_ra\\v4_validated_pipeline\\v4_blinded_holdout_predictions_LOCKED.csv",
+  "predictions_sha256": "ccb32dba197868aec2c6772d1704713119df6d5d2252962e555440c666c4b242",
+  "holdout_trials_spec": [
+    {
+      "nct_id": "NCT00195702",
+      "trial_name": "DE019 (Adalimumab 40 mg SC Q2W + MTX, W52)",
+      "locked_endpoints": {
+        "primary_inflam_metric": "ACR50 (%) or DAS28 % drop at Week 52",
+        "primary_erosion_metric": "Mean change in modified Sharp Erosion Score inhibition vs Placebo (%) at Week 52",
+        "primary_jsn_metric": "Mean change in Joint Space Narrowing (JSN) Score inhibition vs Placebo (%) at Week 52",
+        "primary_remission_metric": "DAS28 < 2.6 clinical remission (%) at Week 52"
+      }
+    },
+    {
+      "nct_id": "NCT01519791",
+      "trial_name": "C-OPERA (Certolizumab Pegol 200 mg SC Q2W + MTX, W52)",
+      "locked_endpoints": {
+        "primary_inflam_metric": "ACR50 (%) or DAS28 % drop at Week 52",
+        "primary_erosion_metric": "Mean change in mTSS Erosion Score inhibition vs Placebo (%) at Week 52",
+        "primary_jsn_metric": "Mean change in mTSS JSN Score inhibition vs Placebo (%) at Week 52",
+        "primary_remission_metric": "DAS28-ESR < 2.6 clinical remission (%) at Week 52"
+      }
+    },
+    {
+      "nct_id": "NCT01061736",
+      "trial_name": "MOBILITY (Sarilumab 200 mg SC Q2W + MTX, W52)",
+      "locked_endpoints": {
+        "primary_inflam_metric": "ACR50 (%) or DAS28-CRP % drop at Week 24/52",
+        "primary_erosion_metric": "Mean change in mTSS Erosion Score inhibition vs Placebo (%) at Week 52",
+        "primary_jsn_metric": "Mean change in mTSS JSN Score inhibition vs Placebo (%) at Week 52",
+        "primary_remission_metric": "DAS28-CRP < 2.6 remission (%) at Week 24/52"
+      }
+    },
+    {
+      "nct_id": "NCT00847613",
+      "trial_name": "ORAL Scan (Tofacitinib 5 mg PO BID + MTX, M6/M12)",
+      "locked_endpoints": {
+        "primary_inflam_metric": "ACR50 (%) or DAS28 % drop at Month 6",
+        "primary_erosion_metric": "Mean change in mTSS Erosion Score inhibition vs Placebo (%) at Month 6",
+        "primary_jsn_metric": "Mean change in mTSS JSN Score inhibition vs Placebo (%) at Month 6",
+        "primary_remission_metric": "DAS28-4(ESR) < 2.6 remission (%) at Month 6"
+      }
+    },
+    {
+      "nct_id": "NCT00122382",
+      "trial_name": "AGREE (Abatacept 10 mg/kg IV Q4W + MTX, Y1)",
+      "locked_endpoints": {
+        "primary_inflam_metric": "ACR50 (%) or DAS28-CRP % drop at Year 1",
+        "primary_erosion_metric": "Mean change in Genant-Sharp Erosion Score inhibition vs Placebo+MTX (%) at Year 1",
+        "primary_jsn_metric": "Mean change in Genant-Sharp JSN Score inhibition vs Placebo+MTX (%) at Year 1",
+        "primary_remission_metric": "DAS28-CRP < 2.6 remission (%) at Year 1"
+      }
+    }
+  ],
+  "acceptance_thresholds": {
+    "max_mae_inflam_pct_pts": 16.0,
+    "max_mae_erosion_pct_pts": 18.0,
+    "max_mae_jsn_pct_pts": 18.0,
+    "max_mae_remission_pct_pts": 16.0,
+    "rule": "ALL FOUR out-of-sample MAE metrics must pass on the single-shot unblinding with ZERO post-lock edits."
+  },
+  "unblinding_executed": false,
+  "validation_passed": null,
+  "discovery_unlocked": false
+}

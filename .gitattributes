@@ -1,0 +1,4 @@
+# Preserve exact file bytes across Windows, macOS, and Linux so cryptographic
+# SHA-256 checksums in V5_EXTERNAL_HOLDOUT_LOCK.json and CHECKSUMS_SHA256.json
+# verify identically on every platform and GitHub Actions CI runner.
+* -text

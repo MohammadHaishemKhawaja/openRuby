@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-28T10:13:00.630143+00:00",
+  "status": "V5_PRE_UNBLINDING_IMMUTABLE_LOCK",
+  "simulator_path": "E:\\workFolder6\\research6_first_principles_ra\\v5_mechanistic_validation\\v5_mechanistic_pkpd_qsp.py",
+  "simulator_sha256": "3b150fc74c7d00d445876e746d3bf41a4d1f3b7e4bb43f23730d020ec08fd402",
+  "predictions_csv_path": "E:\\workFolder6\\research6_first_principles_ra\\v5_mechanistic_validation\\v5_blinded_holdout_predictions_LOCKED.csv",
+  "predictions_sha256": "a814a0a6fd1923af1fe1f3bb5a38fc6c3f7743531f0cbfbdf44f93a80f6e913b",
+  "quarantine_registry_count": 172,
+  "holdout_trials_spec": [
+    {
+      "nct_id": "NCT01007435",
+      "trial_name": "FUNCTION (Tocilizumab 8 mg/kg IV Q4W + MTX vs PBO + MTX, W52)",
+      "eval_days": 365.0,
+      "population": "mtx_naive",
+      "das28_scale": "ESR",
+      "locked_endpoints": {
+        "primary_inflam_metric": "DAS28-ESR % reduction from baseline at Week 52",
+        "primary_erosion_metric": "Modified Sharp Erosion Score inhibition vs Placebo+MTX (%) at Week 52",
+        "primary_jsn_metric": "Sharp Joint Space Narrowing (JSN) Score inhibition vs Placebo+MTX (%) at Week 52",
+        "primary_remission_metric": "DAS28-ESR < 2.6 clinical remission (%) at Week 52"
+      }
+    },
+    {
+      "nct_id": "NCT00195663",
+      "trial_name": "PREMIER (Adalimumab 40 mg SC Q2W + MTX vs MTX, W52)",
+      "eval_days": 365.0,
+      "population": "mtx_naive",
+      "das28_scale": "CRP",
+      "locked_endpoints": {
+        "primary_inflam_metric": "DAS28 % reduction from baseline at Week 52",
+        "primary_erosion_metric": "Joint Erosion Score inhibition vs MTX (%) at Week 52",
+        "primary_jsn_metric": "Joint Space Narrowing (JSN) Score inhibition vs MTX (%) at Week 52",
+        "primary_remission_metric": "DAS28 < 2.6 clinical remission (%) at Week 52"
+      }
+    },
+    {
+      "nct_id": "NCT01711359",
+      "trial_name": "RA-BEGIN (Baricitinib 4 mg PO QD + MTX vs MTX, W52)",
+      "eval_days": 365.0,
+      "population": "mtx_naive",
+      "das28_scale": "ESR",
+      "locked_endpoints": {
+        "primary_inflam_metric": "DAS28-ESR % reduction from baseline at Week 52",
+        "primary_erosion_metric": "Bone Erosion Score inhibition vs MTX (%) at Week 52",
+        "primary_jsn_metric": "Joint Space Narrowing (JSN) Score inhibition vs MTX (%) at Week 52",
+        "primary_remission_metric": "DAS28-ESR < 2.6 (or pre-specified remission) (%) at Week 52"
+      }
+    },
+    {
+      "nct_id": "NCT00468546",
+      "trial_name": "REFLEX (Rituximab 2x1000 mg IV + MTX vs PBO + MTX, TNFi-IR, W24)",
+      "eval_days": 168.0,
+      "population": "tnfi_ir",
+      "das28_scale": "ESR",
+      "locked_endpoints": {
+        "primary_inflam_metric": "DAS28-ESR % reduction from baseline at Week 24",
+        "primary_erosion_metric": "Genant-modified Sharp Erosion Score inhibition vs Placebo+MTX (%) at Week 24",
+        "primary_jsn_metric": "Genant-modified Sharp JSN Score inhibition vs Placebo+MTX (%) at Week 24",
+        "primary_remission_metric": "DAS28-ESR < 2.6 clinical remission (%) at Week 24"
+      }
+    },
+    {
+      "nct_id": "NCT02305849",
+      "trial_name": "RAJ4 (Peficitinib 150 mg PO QD + MTX vs PBO + MTX, MTX-IR, W28)",
+      "eval_days": 196.0,
+      "population": "mtx_ir",
+      "das28_scale": "CRP",
+      "locked_endpoints": {
+        "primary_inflam_metric": "DAS28-CRP % reduction from baseline at Week 28",
+        "primary_erosion_metric": "Modified Sharp Erosion Score inhibition vs Placebo+MTX (%) at Week 28",
+        "primary_jsn_metric": "Modified Sharp JSN Score inhibition vs Placebo+MTX (%) at Week 28",
+        "primary_remission_metric": "DAS28-CRP < 2.6 clinical remission (%) at Week 28"
+      }
+    }
+  ],
+  "acceptance_thresholds": {
+    "max_mae_inflam_pct_pts": 16.0,
+    "max_mae_erosion_pct_pts": 18.0,
+    "max_mae_jsn_pct_pts": 18.0,
+    "max_mae_remission_pct_pts": 16.0,
+    "rule": "ALL FOUR out-of-sample MAE metrics must pass on the single-shot unblinding with ZERO post-lock edits."
+  },
+  "unblinding_executed": false,
+  "validation_passed": null,
+  "discovery_unlocked": false
+}

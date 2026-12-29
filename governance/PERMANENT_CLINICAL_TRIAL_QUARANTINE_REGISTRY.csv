@@ -1,0 +1,178 @@
+nct_id,quarantine_tier,trial_name,drug_regimen,cohort,first_accessed_local,first_accessed_file,n_workspace_files
+NCT00048568,TIER_1_OUTCOME_UNBLINDED,AIM,Abatacept 10mg/kg + MTX,Cohort_A_v2_v3,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H05_registry_query.json,11
+NCT00048581,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H05_registry_query.json,2
+NCT00095498,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT00106535,TIER_1_OUTCOME_UNBLINDED,LITHE,Tocilizumab 8mg/kg + MTX,Cohort_A_v2_v3,2026-12-28 02:00:10,research6_first_principles_ra\clinical_validation\fetch_ctgov_official_results.py,9
+NCT00122382,TIER_1_OUTCOME_UNBLINDED,AGREE,Abatacept 10mg/kg IV Q4W + MTX,Cohort_B_v4_unseen,2026-12-28 03:02:52,research6_first_principles_ra\v4_validated_pipeline\unseen_holdout_metadata_only.json,11
+NCT00152386,TIER_1_OUTCOME_UNBLINDED,RAPID 1,Certolizumab pegol 200mg Q2W + MTX,Cohort_A2_audit_and_revision [MISSING_FROM_V4_GUARD],2026-12-28 02:17:24,research6_first_principles_ra\audit_and_revision\lock_untouched_predictions.py,7
+NCT00154336,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,10
+NCT00174291,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:26:56,research6_first_principles_ra\wave2_live_verification.json,1
+NCT00195663,TIER_1_OUTCOME_UNBLINDED,PREMIER,Adalimumab 40mg SC Q2W + MTX,Cohort_C_v5_unseen,2026-12-28 05:13:00,research6_first_principles_ra\v5_mechanistic_validation\v5_unblinded_ctgov_official.json,1
+NCT00195702,TIER_1_OUTCOME_UNBLINDED,DE019,Adalimumab 40mg Q2W + MTX,Cohort_B_v4_unseen,2026-12-28 03:09:18,research6_first_principles_ra\v4_validated_pipeline\step1_lock_v4_blinded_holdout.py,10
+NCT00264550,TIER_1_OUTCOME_UNBLINDED,GO-FORWARD,Golimumab 50mg Q4W + MTX,Cohort_A2_audit_and_revision [MISSING_FROM_V4_GUARD],2026-12-28 02:17:24,research6_first_principles_ra\audit_and_revision\lock_untouched_predictions.py,8
+NCT00299104,TIER_1_OUTCOME_UNBLINDED,IMAGE,Rituximab 2x1000mg + MTX,Cohort_A_v2_v3,2026-12-28 01:59:32,research6_first_principles_ra\clinical_validation\unblinded_primary_trials_exact.json,11
+NCT00329784,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT00364728,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:28:08,research\ra-review\remaining_hypotheses\sources\registry_search_A07.json,10
+NCT00425932,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 08:49:14,research\ra-review\screening_ledger.csv,1
+NCT00427934,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT00468546,TIER_1_OUTCOME_UNBLINDED,REFLEX,Rituximab 2x1000mg IV + MTX (TNFi-IR),Cohort_C_v5_unseen,2026-12-28 05:13:00,research6_first_principles_ra\v5_mechanistic_validation\v5_unblinded_ctgov_official.json,1
+NCT00491933,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT00533377,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:20:40,research3\5_new_candidates\due_diligence_audit\run_hostile_dd_qsp_stress_test.py,5
+NCT00596219,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:26:56,research6_first_principles_ra\wave2_live_verification.json,1
+NCT00626275,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT00669942,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT00711074,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT00713544,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT00771420,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT00813813,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:29:00,research3\5_new_candidates\due_diligence_audit\BRUTAL_KILL_VS_KEEP_LEDGER.md,1
+NCT00847613,TIER_1_OUTCOME_UNBLINDED,ORAL Scan,Tofacitinib 5/10mg BID + MTX,Cohort_A2_audit_and_revision [LEAKED_INTO_V4],2026-12-28 02:17:24,research6_first_principles_ra\audit_and_revision\lock_untouched_predictions.py,18
+NCT00859859,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT00871767,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT00887770,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT00920478,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H10_preprints.json,1
+NCT00928512,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT00951275,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H04_registry_query.json,2
+NCT00966875,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT00976599,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT00979771,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT01007435,TIER_1_OUTCOME_UNBLINDED,FUNCTION,Tocilizumab 8mg/kg IV Q4W + MTX,Cohort_C_v5_unseen,2026-12-28 05:13:00,research6_first_principles_ra\v5_mechanistic_validation\v5_unblinded_ctgov_official.json,1
+NCT01023256,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT01039688,TIER_1_OUTCOME_UNBLINDED,ORAL Start (Study RA-VI),Tofacitinib 5/10mg BID vs MTX,Pre_Excluded_FDA_Label_Excerpt,2026-12-28 04:48:00,openFDA Xeljanz Label Table 13 (Study RA-VI),1
+NCT01050998,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT01061736,TIER_1_OUTCOME_UNBLINDED,MOBILITY,Sarilumab 150/200mg Q2W + MTX,Cohort_A2_audit_and_revision [LEAKED_INTO_V4],2026-12-28 02:17:24,research6_first_principles_ra\audit_and_revision\lock_untouched_predictions.py,18
+NCT01124006,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:29:00,research3\5_new_candidates\due_diligence_audit\kill_vs_keep_ledger.csv,2
+NCT01142726,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:24,research\ra-review\remaining_hypotheses\sources\NCT01142726.json,11
+NCT01182337,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:29:00,research3\5_new_candidates\due_diligence_audit\BRUTAL_KILL_VS_KEEP_LEDGER.md,1
+NCT01236118,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT01253265,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,1
+NCT01294397,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT01304420,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT01352858,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H07_registry_query.json,2
+NCT01359488,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:26:56,research6_first_principles_ra\wave2_live_verification.json,1
+NCT01374971,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT01377012,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT01377012.json,11
+NCT01384422,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT01426789,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT01451203,TIER_1_OUTCOME_UNBLINDED,C-OPERA (true NCT01451203),Certolizumab pegol 200mg Q2W + MTX (CDP870-275-11-001),Cohort_B_conflated_and_audit_unblinded,2026-12-28 03:13:08,research6_first_principles_ra\v4_validated_pipeline\v4_holdout_full_official_extract.json,1
+NCT01519791,TIER_1_OUTCOME_UNBLINDED,C-EARLY (mislabeled as C-OPERA in v4 lock),Certolizumab pegol 200mg Q2W + MTX (RA0055 Period 1),Cohort_B_v4_unseen [MISLABELED_AS_COPERA],2026-12-28 03:02:52,research6_first_principles_ra\v4_validated_pipeline\unseen_holdout_metadata_only.json,11
+NCT01521923,TIER_2_METADATA_OR_LIT_ACCESSED,C-EARLY Period 2,Certolizumab withdrawal extension of NCT01519791,Pre_Excluded_Extension_of_NCT01519791,2026-12-28 04:48:00,PMC5264210 / metadata discovery,1
+NCT01527084,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT01552538,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT01604343,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 03:02:52,research6_first_principles_ra\v4_validated_pipeline\unseen_holdout_metadata_only.json,1
+NCT01649817,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 08:49:14,research\ra-review\screening_ledger.csv,1
+NCT01706926,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:27:50,research\ra-review\therapeutic_portfolio\trial_registry_snapshot.json,3
+NCT01710358,TIER_1_OUTCOME_UNBLINDED,RA-BEAM,Baricitinib 4mg / Adalimumab + MTX,Cohort_A_v2_v3,2026-12-28 01:59:32,research6_first_principles_ra\clinical_validation\unblinded_primary_trials_exact.json,11
+NCT01711359,TIER_1_OUTCOME_UNBLINDED,RA-BEGIN,Baricitinib 4mg PO QD + MTX,Cohort_C_v5_unseen,2026-12-28 05:13:00,research6_first_principles_ra\v5_mechanistic_validation\v5_unblinded_ctgov_official.json,1
+NCT01712399,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT01751776,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:27:50,research\ra-review\therapeutic_portfolio\trial_registry_snapshot.json,21
+NCT01770106,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT01776398,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT01901900,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT01377012.json,4
+NCT01919164,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:56:26,research\ra-review\regeneration_discovery\regeneration_hypotheses.md,1
+NCT01941940,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H04_registry_query.json,2
+NCT01965132,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT01973569,TIER_1_OUTCOME_UNBLINDED,DESIRABLE,Denosumab 60mg Q6M/Q3M + csDMARD,Cohort_A_v2_v3,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,11
+NCT01988506,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H05_registry_query.json,2
+NCT02123264,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT02196558,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,2
+NCT02213315,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT02270632,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,3
+NCT02305849,TIER_1_OUTCOME_UNBLINDED,RAJ4,Peficitinib 150mg PO QD + MTX,Cohort_C_v5_unseen,2026-12-28 05:13:00,research6_first_principles_ra\v5_mechanistic_validation\v5_unblinded_ctgov_official.json,1
+NCT02418273,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT02430909,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT02430909.json,13
+NCT02467504,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,19
+NCT02504671,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT02603146,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,3
+NCT02629159,TIER_1_OUTCOME_UNBLINDED,SELECT-COMPARE,Upadacitinib 15mg QD / Adalimumab + MTX,Cohort_A2_audit_and_revision [MISSING_FROM_V4_GUARD],2026-12-28 02:17:24,research6_first_principles_ra\audit_and_revision\lock_untouched_predictions.py,8
+NCT02778906,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,2
+NCT02780388,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 15:04:32,research\ra-review\top_three_reproduction\sources\NCT02780388.json,15
+NCT02799472,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H11_registry_query.json,2
+NCT02808871,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,1
+NCT02831855,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT02862574,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:29:48,research\ra-review\remaining_hypotheses\retrieve_public_sources.py,6
+NCT02960438,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,3
+NCT02960490,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,2
+NCT02999178,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,1
+NCT03001219,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,15
+NCT03087240,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT03160001,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H16_registry_query.json,2
+NCT03235752,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:28:06,research\ra-review\remaining_hypotheses\sources\NCT03235752.json,12
+NCT03239080,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,11
+NCT03241108,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT03245320,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT03294998,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 21:00:40,research\ra-review\regeneration_discovery\cohort_validation\acquire_targets.py,2
+NCT03302884,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT03337165,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H07_registry_query.json,2
+NCT03414502,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT03429426,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT03500731,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:26:56,research6_first_principles_ra\wave2_live_verification.json,1
+NCT03750643,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,9
+NCT03898804,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT03905525,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT03970837,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT03970837.json,12
+NCT03972709,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:20:40,research3\5_new_candidates\due_diligence_audit\run_hostile_dd_qsp_stress_test.py,4
+NCT03980483,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT03980483.json,12
+NCT04085471,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,6
+NCT04092244,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,6
+NCT04129164,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,3
+NCT04134728,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT04134728.json,14
+NCT04163991,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,32
+NCT04186871,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:28,research\ra-review\remaining_hypotheses\sources\NCT04186871.json,8
+NCT04201535,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:28:08,research\ra-review\remaining_hypotheses\sources\registry_search_A16.json,10
+NCT04270084,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT04307953,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:55:48,research5_evidence_driven_ra\DOSSIER_01_Saracatinib_SRC_RA.md,1
+NCT04311567,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H13_registry_query.json,2
+NCT04333147,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:22:26,research\ra-review\remaining_hypotheses\sources\NCT03980483.json,14
+NCT04376684,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H11_preprints.json,1
+NCT04415502,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,7
+NCT04493658,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT04539964,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,19
+NCT04577781,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:54:04,research5_evidence_driven_ra\prescreening_kill_ledger.csv,2
+NCT04618016,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT04638673,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_preprints.json,1
+NCT04804241,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:55:48,research5_evidence_driven_ra\DOSSIER_02_Senicapoc_KCNN4_RA.md,1
+NCT04870203,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT04968912,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H16_registry_query.json,2
+NCT04991753,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,4
+NCT05221619,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H16_registry_query.json,1
+NCT05251870,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,24
+NCT05306353,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H01_registry_query.json,2
+NCT05462522,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:14:20,research\ra-review\synovial_restoration\RO7303509_systemic_sclerosis_registry.json,12
+NCT05544448,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H05_registry_query.json,2
+NCT05605665,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H05_registry_query.json,2
+NCT05644795,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT05767801,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,20
+NCT05777577,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT05879419,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:16,research\ra-review\manuscript_audit\sources\H05_registry_query.json,2
+NCT06028438,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:28:06,research\ra-review\remaining_hypotheses\sources\NCT06028438.json,13
+NCT06097260,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:13:48,research\ra-review\synovial_restoration\registry_snapshot.json,10
+NCT06103877,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 15:05:34,research\ra-review\top_three_reproduction\sources\NCT06103877.json,10
+NCT06104124,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,3
+NCT06155604,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:43:30,research6_first_principles_ra\wave3_master_targets.json,1
+NCT06245408,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,3
+NCT06417138,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT06424652,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT06438445,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:43:30,research6_first_principles_ra\wave3_master_targets.json,1
+NCT06468033,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT06475495,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 08:51:20,research\ra-review\report_validation.md,23
+NCT06489067,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 01:43:30,research6_first_principles_ra\wave3_master_targets.json,1
+NCT06527547,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT06692452,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,1
+NCT06714123,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-28 00:55:48,research5_evidence_driven_ra\DOSSIER_02_Senicapoc_KCNN4_RA.md,1
+NCT06741891,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT06741969,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H16_registry_query.json,2
+NCT06747949,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,3
+NCT06779123,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT06794008,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H12_registry_query.json,2
+NCT06818045,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:18,research\ra-review\manuscript_audit\sources\H09_registry_query.json,2
+NCT06875102,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT07138898,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:20,research\ra-review\manuscript_audit\sources\H14_registry_query.json,2
+NCT07274124,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT07276581,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 09:00:26,research\ra-review\expanded_review\clinicaltrials_registry_snapshot.json,33
+NCT07349420,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 14:28:08,research\ra-review\remaining_hypotheses\sources\registry_search_A07.json,12
+NCT07423533,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT07489326,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT07646470,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,3
+NCT07823790,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:52:44,research\ra-review\regeneration_discovery\registry_preprint_search.json,1
+NCT07870564,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H02_registry_query.json,2
+NCT08002540,TIER_2_METADATA_OR_LIT_ACCESSED,,,Workspace_Metadata_or_Lit,2026-12-27 20:35:14,research\ra-review\manuscript_audit\sources\H04_registry_query.json,2

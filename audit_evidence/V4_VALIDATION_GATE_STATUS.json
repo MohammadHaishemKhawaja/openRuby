@@ -1,0 +1,50 @@
+{
+  "simulator_sha256": "c113119b6eaa0081d90992016e2e3b53e95297e6abd318c3d294a2e465cf0004",
+  "predictions_sha256": "ccb32dba197868aec2c6772d1704713119df6d5d2252962e555440c666c4b242",
+  "regression_tests_passed": true,
+  "regression_test_count": 25,
+  "external_validation_passed": false,
+  "discovery_unlocked": false,
+  "endpoint_verdicts": [
+    {
+      "Endpoint": "DAS28 Inflammation Reduction (%)",
+      "MAE_pct_pts": 7.1,
+      "PreReg_Max_MAE": 16.0,
+      "RMSE_pct_pts": 7.9,
+      "Signed_Bias": 2.9,
+      "Pearson_r": 0.694,
+      "Spearman_rho": 0.5,
+      "Gate_Pass": true
+    },
+    {
+      "Endpoint": "Bone Erosion Inhibition vs. Control (%)",
+      "MAE_pct_pts": 21.1,
+      "PreReg_Max_MAE": 18.0,
+      "RMSE_pct_pts": 21.7,
+      "Signed_Bias": -16.0,
+      "Pearson_r": 0.696,
+      "Spearman_rho": 0.6,
+      "Gate_Pass": false
+    },
+    {
+      "Endpoint": "Cartilage / JSN Inhibition vs. Control (%)",
+      "MAE_pct_pts": 17.8,
+      "PreReg_Max_MAE": 18.0,
+      "RMSE_pct_pts": 21.7,
+      "Signed_Bias": -1.4,
+      "Pearson_r": 0.51,
+      "Spearman_rho": 0.5,
+      "Gate_Pass": true
+    },
+    {
+      "Endpoint": "DAS28 < 2.6 Clinical Remission (%)",
+      "MAE_pct_pts": 13.1,
+      "PreReg_Max_MAE": 16.0,
+      "RMSE_pct_pts": 13.6,
+      "Signed_Bias": 5.9,
+      "Pearson_r": 0.656,
+      "Spearman_rho": 0.7,
+      "Gate_Pass": true
+    }
+  ]
+}

@@ -1,0 +1,7038 @@
+{
+  "NCT01007435": {
+    "trial_name_locked": "FUNCTION (Tocilizumab 8 mg/kg IV Q4W + MTX vs PBO + MTX, W52)",
+    "acronym": "",
+    "orgStudyId": "WA19926",
+    "pmids": [
+      "28389552",
+      "26511996"
+    ],
+    "baseline_measures": [],
+    "outcomes": [
+      {
+        "type": "PRIMARY",
+        "title": "Percentage of Participants With a Disease Activity Score 28 (DAS28) Remission Response at Week 24",
+        "timeFrame": "Week 24",
+        "unit": "Percentage of participants",
+        "denoms": {
+          "Placebo to Tocilizumab + Methotrexate": "287",
+          "Tocilizumab 4 mg/kg + Methotrexate": "288",
+          "Tocilizumab 8 mg/kg + Methotrexate": "290",
+          "Tocilizumab 8 mg/kg + Placebo to Methotrexate": "292"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo to Tocilizumab + Methotrexate",
+            "val": "15.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 4 mg/kg + Methotrexate",
+            "val": "31.9",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Methotrexate",
+            "val": "44.8",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Placebo to Methotrexate",
+            "val": "38.7",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a Disease Activity Score 28 (DAS28) Remission Response at Week 52",
+        "timeFrame": "Week 52",
+        "unit": "Percentage of participants",
+        "denoms": {
+          "Placebo to Tocilizumab + Methotrexate": "287",
+          "Tocilizumab 4 mg/kg + Methotrexate": "288",
+          "Tocilizumab 8 mg/kg + Methotrexate": "290",
+          "Tocilizumab 8 mg/kg + Placebo to Methotrexate": "292"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo to Tocilizumab + Methotrexate",
+            "val": "19.5",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 4 mg/kg + Methotrexate",
+            "val": "34.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Methotrexate",
+            "val": "49.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Placebo to Methotrexate",
+            "val": "39.4",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Modified Total Sharp Score (mTSS) at Week 52",
+        "timeFrame": "Baseline to Week 52",
+        "unit": "Units on a scale",
+        "denoms": {
+          "Placebo to Tocilizumab + Methotrexate": "267",
+          "Tocilizumab 4 mg/kg + Methotrexate": "267",
+          "Tocilizumab 8 mg/kg + Methotrexate": "273",
+          "Tocilizumab 8 mg/kg + Placebo to Methotrexate": "275"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo to Tocilizumab + Methotrexate",
+            "val": "1.14",
+            "spread": "4.297"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 4 mg/kg + Methotrexate",
+            "val": "0.42",
+            "spread": "2.929"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Methotrexate",
+            "val": "0.08",
+            "spread": "2.090"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Placebo to Methotrexate",
+            "val": "0.26",
+            "spread": "1.876"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Modified Sharp Erosion Score at Week 52",
+        "timeFrame": "Baseline to Week 52",
+        "unit": "Units on a scale",
+        "denoms": {
+          "Placebo to Tocilizumab + Methotrexate": "267",
+          "Tocilizumab 4 mg/kg + Methotrexate": "267",
+          "Tocilizumab 8 mg/kg + Methotrexate": "273",
+          "Tocilizumab 8 mg/kg + Placebo to Methotrexate": "275"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo to Tocilizumab + Methotrexate",
+            "val": "0.63",
+            "spread": "2.556"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 4 mg/kg + Methotrexate",
+            "val": "0.25",
+            "spread": "1.686"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Methotrexate",
+            "val": "0.05",
+            "spread": "1.736"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Placebo to Methotrexate",
+            "val": "0.15",
+            "spread": "1.544"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Sharp Joint Space Narrowing Score at Week 52",
+        "timeFrame": "Baseline to Week 52",
+        "unit": "Units on a scale",
+        "denoms": {
+          "Placebo to Tocilizumab + Methotrexate": "267",
+          "Tocilizumab 4 mg/kg + Methotrexate": "268",
+          "Tocilizumab 8 mg/kg + Methotrexate": "273",
+          "Tocilizumab 8 mg/kg + Placebo to Methotrexate": "275"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo to Tocilizumab + Methotrexate",
+            "val": "0.51",
+            "spread": "2.362"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 4 mg/kg + Methotrexate",
+            "val": "0.17",
+            "spread": "1.645"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Methotrexate",
+            "val": "0.03",
+            "spread": "0.751"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Tocilizumab 8 mg/kg + Placebo to Methotrexate",
+            "val": "0.11",
+            "spread": "1.046"
+          }
+        ]
+      }
+    ]
+  },
+  "NCT00195663": {
+    "trial_name_locked": "PREMIER (Adalimumab 40 mg SC Q2W + MTX vs MTX, W52)",
+    "acronym": "PREMIER",
+    "orgStudyId": "DE013",
+    "pmids": [
+      "31707982",
+      "30076156",
+      "29955381",
+      "29018564",
+      "28950430",
+      "27338778",
+      "25994819",
+      "25073879",
+      "24293583",
+      "24241487",
+      "22915617",
+      "22045836"
+    ],
+    "baseline_measures": [],
+    "outcomes": [
+      {
+        "type": "PRIMARY",
+        "title": "Number of Participants Meeting American College of Rheumatology 50% (ACR50) Response Criteria at Week 52",
+        "timeFrame": "Baseline and 52 Weeks",
+        "unit": "participants",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "118",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "113",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "165",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "PRIMARY",
+        "title": "Change From Baseline in Modified Total Sharp Score (mTSS) at Week 52",
+        "timeFrame": "Baseline and Week 52",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "5.7",
+            "spread": "12.7"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "3.0",
+            "spread": "11.2"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "1.3",
+            "spread": "6.5"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants Meeting American College of Rheumatology 50% (ACR50) Response Criteria at Week 104",
+        "timeFrame": "Baseline and Week 104",
+        "unit": "participants",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "110",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "101",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "158",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Modified Total Sharp Score (mTSS) at Week 104",
+        "timeFrame": "Baseline and Week 104",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "10.4",
+            "spread": "21.7"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "5.5",
+            "spread": "15.8"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "1.9",
+            "spread": "8.3"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants Who Achieved Clinical Remission, Defined as a Disease Activity 28 (DAS28) Score < 2.6 at Week 52",
+        "timeFrame": "Week 52",
+        "unit": "participants",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "53",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "64",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "115",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants Meeting American College of Rheumatology 50% (ACR50) Response Criteria at Weeks 26 and 76",
+        "timeFrame": "Baseline and Weeks 26 and 76",
+        "unit": "participants",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "Week 26",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "104",
+            "spread": ""
+          },
+          {
+            "class": "Week 26",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "96",
+            "spread": ""
+          },
+          {
+            "class": "Week 26",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "157",
+            "spread": ""
+          },
+          {
+            "class": "Week 76",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "114",
+            "spread": ""
+          },
+          {
+            "class": "Week 76",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "114",
+            "spread": ""
+          },
+          {
+            "class": "Week 76",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "161",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Disease Activity Score (DAS28) During the Double-blind Treatment Phase",
+        "timeFrame": "Baseline and Weeks 26, 52, 76, and 104",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "Week 26 [N=209, 218, 229]",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-2.6",
+            "spread": "1.3"
+          },
+          {
+            "class": "Week 26 [N=209, 218, 229]",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "-2.4",
+            "spread": "1.4"
+          },
+          {
+            "class": "Week 26 [N=209, 218, 229]",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "-3.2",
+            "spread": "1.3"
+          },
+          {
+            "class": "Week 52 [N=184, 185, 206]",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-2.8",
+            "spread": "1.4"
+          },
+          {
+            "class": "Week 52 [N=184, 185, 206]",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "-2.8",
+            "spread": "1.5"
+          },
+          {
+            "class": "Week 52 [N=184, 185, 206]",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "-3.6",
+            "spread": "1.3"
+          },
+          {
+            "class": "Week 76 [N=173, 173, 197]",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-3.1",
+            "spread": "1.2"
+          },
+          {
+            "class": "Week 76 [N=173, 173, 197]",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "-3.0",
+            "spread": "1.5"
+          },
+          {
+            "class": "Week 76 [N=173, 173, 197]",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "-3.7",
+            "spread": "1.3"
+          },
+          {
+            "class": "Week 104 [N=161, 158, 191]",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-3.1",
+            "spread": "1.4"
+          },
+          {
+            "class": "Week 104 [N=161, 158, 191]",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "-3.2",
+            "spread": "1.4"
+          },
+          {
+            "class": "Week 104 [N=161, 158, 191]",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "-3.8",
+            "spread": "1.3"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Joint Erosion Score During the Double-blind Treatment Period",
+        "timeFrame": "Baseline and Weeks 52 and 104",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "3.7",
+            "spread": "8.4"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "1.7",
+            "spread": "5.7"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "0.8",
+            "spread": "3.3"
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "6.4",
+            "spread": "14.3"
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "3.0",
+            "spread": "8.3"
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "1.0",
+            "spread": "4.7"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Joint Space Narrowing Score During the Double-blind Treatment Period",
+        "timeFrame": "Baseline and Weeks 52 and 104",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "2.0",
+            "spread": "6.3"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "1.3",
+            "spread": "6.6"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "0.5",
+            "spread": "4.2"
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "4.0",
+            "spread": "10.9"
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "2.6",
+            "spread": "9.5"
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "0.9",
+            "spread": "5.1"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants With No Worsening in Modified Total Sharp Score or Components During the Double-blind Treatment Phase",
+        "timeFrame": "Baseline and Weeks 52 and 104",
+        "unit": "participants",
+        "denoms": {
+          "Methotrexate": "257",
+          "Adalimumab": "274",
+          "Adalimumab + Methotrexate": "268"
+        },
+        "rows": [
+          {
+            "class": "Modified Total Sharp Score: Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "78",
+            "spread": ""
+          },
+          {
+            "class": "Modified Total Sharp Score: Week 52",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "112",
+            "spread": ""
+          },
+          {
+            "class": "Modified Total Sharp Score: Week 52",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "141",
+            "spread": ""
+          },
+          {
+            "class": "Modified Total Sharp Score: Week 104",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "70",
+            "spread": ""
+          },
+          {
+            "class": "Modified Total Sharp Score: Week 104",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "105",
+            "spread": ""
+          },
+          {
+            "class": "Modified Total Sharp Score: Week 104",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "136",
+            "spread": ""
+          },
+          {
+            "class": "Erosion Scoe: Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "91",
+            "spread": ""
+          },
+          {
+            "class": "Erosion Scoe: Week 52",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "133",
+            "spread": ""
+          },
+          {
+            "class": "Erosion Scoe: Week 52",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "158",
+            "spread": ""
+          },
+          {
+            "class": "Erosion Score: Week 104",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "81",
+            "spread": ""
+          },
+          {
+            "class": "Erosion Score: Week 104",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "121",
+            "spread": ""
+          },
+          {
+            "class": "Erosion Score: Week 104",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "148",
+            "spread": ""
+          },
+          {
+            "class": "Joint Space Narrowing Score: Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "127",
+            "spread": ""
+          },
+          {
+            "class": "Joint Space Narrowing Score: Week 52",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "159",
+            "spread": ""
+          },
+          {
+            "class": "Joint Space Narrowing Score: Week 52",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "190",
+            "spread": ""
+          },
+          {
+            "class": "Joint Space Narrowing Score: Week 104",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "112",
+            "spread": ""
+          },
+          {
+            "class": "Joint Space Narrowing Score: Week 104",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "147",
+            "spread": ""
+          },
+          {
+            "class": "Joint Space Narrowing Score: Week 104",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "175",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants With No Erosions at Baseline and No New Erosions at Weeks 52 and 104",
+        "timeFrame": "Baseline and Weeks 52 and 104",
+        "unit": "participants",
+        "denoms": {
+          "Methotrexate": "11",
+          "Adalimumab": "16",
+          "Adalimumab + Methotrexate": "20"
+        },
+        "rows": [
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "8",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "10",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "13",
+            "spread": ""
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "7",
+            "spread": ""
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "8",
+            "spread": ""
+          },
+          {
+            "class": "Week 104",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "11",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants Meeting ACR50 Response Criteria Over 10 Years by Adalimumab Exposure",
+        "timeFrame": "Baseline and after 1, 2, 5, and 10 years of adalimumab exposure. Baseline was the last value prior to the first dose of adalimumab.",
+        "unit": "participants",
+        "denoms": {
+          "Any Adalimumab": "687"
+        },
+        "rows": [
+          {
+            "class": "Year 1 [N=410]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "269",
+            "spread": ""
+          },
+          {
+            "class": "Year 2 [N=385]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "266",
+            "spread": ""
+          },
+          {
+            "class": "Year 5 [N=325]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "194",
+            "spread": ""
+          },
+          {
+            "class": "Year 10 [N=170]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "127",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in DAS28 Over 10 Years by Adalimumab Exposure",
+        "timeFrame": "Baseline and Years 1, 2, 5, and 10. Baseline was the last value prior to the first dose of adalimumab. For patients randomized to the MTX arm in the DB phase, Baseline was the last visit prior to the first adalimumab dose at Week 106.",
+        "unit": "units on a scale",
+        "denoms": {
+          "Any Adalimumab": "689"
+        },
+        "rows": [
+          {
+            "class": "Year 1 [N=403]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "-3.2",
+            "spread": "1.49"
+          },
+          {
+            "class": "Year 2 [N=386]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "-3.3",
+            "spread": "1.61"
+          },
+          {
+            "class": "Year 5 [N=330]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "-2.8",
+            "spread": "1.93"
+          },
+          {
+            "class": "Year 10 [N=158]",
+            "cat": "",
+            "group": "Any Adalimumab",
+            "val": "-3.9",
+            "spread": "1.29"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Number of Participants With DAS28 < 2.6 and < 3.2 Over 10 Years by Adalimumab Exposure",
+        "timeFrame": "After 1, 2, 5, and 10 years of adalimumab exposure",
+        "unit": "participants",
+        "denoms": {
+          "Adalimumab: DAS28 < 2.6": "694",
+          "Adalimumab: DAS28 < 3.2": "694"
+        },
+        "rows": [
+          {
+            "class": "Year 1 [N=405]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 2.6",
+            "val": "173",
+            "spread": ""
+          },
+          {
+            "class": "Year 1 [N=405]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 3.2",
+            "val": "244",
+            "spread": ""
+          },
+          {
+            "class": "Year 2 [N=389]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 2.6",
+            "val": "215",
+            "spread": ""
+          },
+          {
+            "class": "Year 2 [N=389]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 3.2",
+            "val": "271",
+            "spread": ""
+          },
+          {
+            "class": "Year 5 [N=333]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 2.6",
+            "val": "190",
+            "spread": ""
+          },
+          {
+            "class": "Year 5 [N=333]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 3.2",
+            "val": "244",
+            "spread": ""
+          },
+          {
+            "class": "Year 10 [N=159]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 2.6",
+            "val": "109",
+            "spread": ""
+          },
+          {
+            "class": "Year 10 [N=159]",
+            "cat": "",
+            "group": "Adalimumab: DAS28 < 3.2",
+            "val": "135",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Modified Total Sharp Score (mTSS) Over 10 Years",
+        "timeFrame": "Baseline (prior to first study drug treatment) and Years 2 and 10",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "83",
+          "Adalimumab": "93",
+          "Adalimumab + Methotrexate": "90"
+        },
+        "rows": [
+          {
+            "class": "Year 2 [N=83, 92, 89]",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "6.3",
+            "spread": "12.44"
+          },
+          {
+            "class": "Year 2 [N=83, 92, 89]",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "5.1",
+            "spread": "9.63"
+          },
+          {
+            "class": "Year 2 [N=83, 92, 89]",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "0.3",
+            "spread": "3.00"
+          },
+          {
+            "class": "Year 10 [N= 83, 93, 90]",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "10.8",
+            "spread": "20.01"
+          },
+          {
+            "class": "Year 10 [N= 83, 93, 90]",
+            "cat": "",
+            "group": "Adalimumab",
+            "val": "9.2",
+            "spread": "15.21"
+          },
+          {
+            "class": "Year 10 [N= 83, 93, 90]",
+            "cat": "",
+            "group": "Adalimumab + Methotrexate",
+            "val": "3.9",
+            "spread": "9.64"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Composite Score of ACR50 Plus No Change in Modified Total Sharp Score",
+        "timeFrame": "Year 10",
+        "unit": "",
+        "denoms": {
+          "Methotrexate": "0",
+          "Adalimumab": "0",
+          "Adalimumab + Methotrexate": "0"
+        },
+        "rows": []
+      }
+    ]
+  },
+  "NCT01711359": {
+    "trial_name_locked": "RA-BEGIN (Baricitinib 4 mg PO QD + MTX vs MTX, W52)",
+    "acronym": "RA-BEGIN",
+    "orgStudyId": "14062",
+    "pmids": [
+      "37015757",
+      "35264432",
+      "34706874",
+      "34526397",
+      "32414425",
+      "31233281",
+      "30219772",
+      "29463520",
+      "28923098",
+      "27723271"
+    ],
+    "baseline_measures": [],
+    "outcomes": [
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in the Disease Activity Score Based on a 28-Joint Count and High-sensitivity C-reactive Protein (DAS28-hsCRP)",
+        "timeFrame": "Baseline, Week 24",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "210",
+          "Baricitinib": "159",
+          "Baricitinib + MTX": "215"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-2.01",
+            "spread": "1.51"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "-2.74",
+            "spread": "1.39"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "-2.82",
+            "spread": "1.58"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in the Modified Total Sharp Score (mTSS)",
+        "timeFrame": "Baseline, Week 24",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "191",
+          "Baricitinib": "152",
+          "Baricitinib + MTX": "198"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "0.64",
+            "spread": "1.81"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "0.43",
+            "spread": "1.18"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "0.32",
+            "spread": "1.14"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving American College of Rheumatology 50% (ACR50) Response",
+        "timeFrame": "Week 12, Week 24, Week 52",
+        "unit": "Percent of participants",
+        "denoms": {
+          "Methotrexate": "210",
+          "Baricitinib": "159",
+          "Baricitinib + MTX": "215"
+        },
+        "rows": [
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "32.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "54.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "60.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "43.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "59.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "63.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "37.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "57.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "61.9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Disease Activity Score 28-Erythrocyte Sedimentation Rate (DAS28-ESR)",
+        "timeFrame": "Baseline, Week 24; Baseline, Week 52",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "203",
+          "Baricitinib": "159",
+          "Baricitinib + MTX": "209"
+        },
+        "rows": [
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-2.20",
+            "spread": "1.53"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "-2.76",
+            "spread": "1.45"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "-3.06",
+            "spread": "1.46"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "-2.32",
+            "spread": "1.77"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "-2.84",
+            "spread": "1.57"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "-3.22",
+            "spread": "1.48"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving American College of Rheumatology/European League Against Rheumatism (ACR/EULAR) Remission",
+        "timeFrame": "Week 12, Week 24, Week 52",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Methotrexate": "210",
+          "Baricitinib": "159",
+          "Baricitinib + MTX": "215"
+        },
+        "rows": [
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "5.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "13.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "14.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "8.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "18.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "16.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "11.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "17.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "20.9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Joint Space Narrowing and Bone Erosion Scores",
+        "timeFrame": "Baseline, Week 24; Baseline, Week 52",
+        "unit": "units on a scale",
+        "denoms": {
+          "Methotrexate": "210",
+          "Baricitinib": "159",
+          "Baricitinib + MTX": "215"
+        },
+        "rows": [
+          {
+            "class": "JSN Week 24",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "0.15",
+            "spread": "0.94"
+          },
+          {
+            "class": "JSN Week 24",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "0.08",
+            "spread": "0.44"
+          },
+          {
+            "class": "JSN Week 24",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "0.05",
+            "spread": "0.44"
+          },
+          {
+            "class": "JSN Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "0.23",
+            "spread": "1.00"
+          },
+          {
+            "class": "JSN Week 52",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "0.26",
+            "spread": "1.14"
+          },
+          {
+            "class": "JSN Week 52",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "0.08",
+            "spread": "0.88"
+          },
+          {
+            "class": "Bone Erosion Week 24",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "0.49",
+            "spread": "1.14"
+          },
+          {
+            "class": "Bone Erosion Week 24",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "0.35",
+            "spread": "0.92"
+          },
+          {
+            "class": "Bone Erosion Week 24",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "0.27",
+            "spread": "0.95"
+          },
+          {
+            "class": "Bone Erosion Week 52",
+            "cat": "",
+            "group": "Methotrexate",
+            "val": "0.80",
+            "spread": "1.80"
+          },
+          {
+            "class": "Bone Erosion Week 52",
+            "cat": "",
+            "group": "Baricitinib",
+            "val": "0.55",
+            "spread": "1.48"
+          },
+          {
+            "class": "Bone Erosion Week 52",
+            "cat": "",
+            "group": "Baricitinib + MTX",
+            "val": "0.33",
+            "spread": "1.21"
+          }
+        ]
+      }
+    ]
+  },
+  "NCT00468546": {
+    "trial_name_locked": "REFLEX (Rituximab 2x1000 mg IV + MTX vs PBO + MTX, TNFi-IR, W24)",
+    "acronym": "",
+    "orgStudyId": "WA17042",
+    "pmids": [
+      "22127691",
+      "18512710"
+    ],
+    "baseline_measures": [],
+    "outcomes": [
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With DAS28 Low Disease Activity and DAS28 Remission at Week 24",
+        "timeFrame": "Week 24",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo Plus Methotrexate": "201",
+          "Rituximab Plus Methotrexate": "298"
+        },
+        "rows": [
+          {
+            "class": "Low disease activity",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "2",
+            "spread": ""
+          },
+          {
+            "class": "Low disease activity",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "15",
+            "spread": ""
+          },
+          {
+            "class": "Remission",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "0",
+            "spread": ""
+          },
+          {
+            "class": "Remission",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Mean Change From Baseline in the Genant-modified Sharp Joint Space Narrowing Score, Genant-modified Sharp Total Score, and Erosion Score",
+        "timeFrame": "From Baseline (Day 1) to Weeks (W) 24, 56, and 104",
+        "unit": "units on a scale",
+        "denoms": {
+          "Placebo Plus Methotrexate": "201",
+          "Rituximab Plus Methotrexate": "298"
+        },
+        "rows": [
+          {
+            "class": "Sharp-Genant total score, W24, n = 201, 298",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "-4.3",
+            "spread": "24.09"
+          },
+          {
+            "class": "Sharp-Genant total score, W24, n = 201, 298",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "-1.2",
+            "spread": "20.90"
+          },
+          {
+            "class": "Sharp-Genant total score, W56, n = 184, 273",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "2.31",
+            "spread": "5.283"
+          },
+          {
+            "class": "Sharp-Genant total score, W56, n = 184, 273",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "1.00",
+            "spread": "2.751"
+          },
+          {
+            "class": "Sharp-Genant total score, W104, n = 186,279",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "2.82",
+            "spread": "6.398"
+          },
+          {
+            "class": "Sharp-Genant total score, W104, n = 186,279",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "1.16",
+            "spread": "3.429"
+          },
+          {
+            "class": "Erosion score, W24, n = 201, 298",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "-1.6",
+            "spread": "12.15"
+          },
+          {
+            "class": "Erosion score, W24, n = 201, 298",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "-0.4",
+            "spread": "10.45"
+          },
+          {
+            "class": "Erosion score, W56, n = 184, 273",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "1.32",
+            "spread": "3.155"
+          },
+          {
+            "class": "Erosion score, W56, n = 184, 273",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "0.59",
+            "spread": "1.843"
+          },
+          {
+            "class": "Erosion score, W104, n = 186,279",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "1.81",
+            "spread": "4.187"
+          },
+          {
+            "class": "Erosion score, W104, n = 186,279",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "0.73",
+            "spread": "2.262"
+          },
+          {
+            "class": "Joint space narrowing score, W24, n = 201, 298",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "-2.5",
+            "spread": "12.71"
+          },
+          {
+            "class": "Joint space narrowing score, W24, n = 201, 298",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "-0.9",
+            "spread": "10.90"
+          },
+          {
+            "class": "Joint space narrowing score, W56, n = 184, 273",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "0.99",
+            "spread": "2.571"
+          },
+          {
+            "class": "Joint space narrowing score, W56, n = 184, 273",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "0.41",
+            "spread": "1.323"
+          },
+          {
+            "class": "Joint space narrowing score, W104, n = 186,279",
+            "cat": "",
+            "group": "Placebo Plus Methotrexate",
+            "val": "1.01",
+            "spread": "2.618"
+          },
+          {
+            "class": "Joint space narrowing score, W104, n = 186,279",
+            "cat": "",
+            "group": "Rituximab Plus Methotrexate",
+            "val": "0.43",
+            "spread": "1.563"
+          }
+        ]
+      }
+    ]
+  },
+  "NCT02305849": {
+    "trial_name_locked": "RAJ4 (Peficitinib 150 mg PO QD + MTX vs PBO + MTX, MTX-IR, W28)",
+    "acronym": "",
+    "orgStudyId": "015K-CL-RAJ4",
+    "pmids": [
+      "35267027",
+      "34429152",
+      "33929089",
+      "33068028",
+      "31350269"
+    ],
+    "baseline_measures": [
+      {
+        "title": "Erosion Score",
+        "unit": "units on a scale",
+        "values": {
+          "Peficitinib 100 mg": "10.34 (sp:17.47)",
+          "Peficitinib 150 mg": "9.76 (sp:15.93)",
+          "Placebo": "11.03 (sp:17.96)",
+          "Total": "10.37 (sp:17.11)"
+        }
+      },
+      {
+        "title": "Joint Space Narrowing (JSN) Score",
+        "unit": "units on a scale",
+        "values": {
+          "Peficitinib 100 mg": "14.89 (sp:19.47)",
+          "Peficitinib 150 mg": "15.23 (sp:18.33)",
+          "Placebo": "17.37 (sp:20.13)",
+          "Total": "15.82 (sp:19.31)"
+        }
+      },
+      {
+        "title": "Modified Total Sharp Score (mTSS)",
+        "unit": "units on a scale",
+        "values": {
+          "Peficitinib 100 mg": "25.23 (sp:35.5)",
+          "Peficitinib 150 mg": "25 (sp:32.38)",
+          "Placebo": "28.4 (sp:36.28)",
+          "Total": "26.19 (sp:34.71)"
+        }
+      }
+    ],
+    "outcomes": [
+      {
+        "type": "PRIMARY",
+        "title": "Change From Baseline in mTSS at Week 28",
+        "timeFrame": "Baseline and week 28/ET",
+        "unit": "units on a scale",
+        "denoms": {
+          "Placebo": "153",
+          "Peficitinib 100 mg": "164",
+          "Peficitinib 150 mg": "164"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "3.37",
+            "spread": "5.46"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "1.62",
+            "spread": "4.23"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "1.03",
+            "spread": "2.86"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With an ACR50-CRP Response at Week 12",
+        "timeFrame": "Baseline and week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "170",
+          "Peficitinib 100 mg": "174",
+          "Peficitinib 150 mg": "174"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "7.6",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "29.9",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "46.0",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With an ACR50-CRP Response Through Week 52",
+        "timeFrame": "Baseline, weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "174",
+          "Peficitinib 150 mg": "174",
+          "Placebo / Peficitinib 100 mg at Week 12": "37",
+          "Placebo / Peficitinib 150 mg at Week 12": "38",
+          "Placebo / Peficitinib 100 mg at Week 28": "39",
+          "Placebo / Peficitinib 150 mg at Week 28": "34"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "10.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "15.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "2.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "10.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "19.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "33.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "2.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "12.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "2.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "29.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "48.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "23.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "5.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "46.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "53.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "13.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "21.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "38.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "8.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "51.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "54.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "35.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "37.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "35.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "29.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "56.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "47.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "52.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "33.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "29.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "63.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "50.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "69.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "28.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "23.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "59.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "65.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "52.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "61.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "56.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "52.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "55.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "67.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "58.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "71.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "64.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "60.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "61.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "68.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "48.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "67.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "66.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "66.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "57.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "71.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "52.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "72.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "72.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "63.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "60.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "64.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "60.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "69.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "71.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "66.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "66.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "68.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "63.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "63.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "67.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "69.7",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "60.3",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "62.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "62.2",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "55.3",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "69.2",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "70.6",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in mTSS at Week 52",
+        "timeFrame": "Baseline and week 52/ET",
+        "unit": "units on a scale",
+        "denoms": {
+          "Placebo": "153",
+          "Peficitinib 100 mg": "164",
+          "Peficitinib 150 mg": "164"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "6.27",
+            "spread": "10.18"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "2.12",
+            "spread": "5.83"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "1.54",
+            "spread": "4.11"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in JSN Score at Week 28 and Week 52",
+        "timeFrame": "Baseline and weeks 28/ET and 52/ET",
+        "unit": "units on a scale",
+        "denoms": {
+          "Placebo": "153",
+          "Peficitinib 100 mg": "164",
+          "Peficitinib 150 mg": "164"
+        },
+        "rows": [
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Placebo",
+            "val": "1.90",
+            "spread": "3.76"
+          },
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "0.99",
+            "spread": "2.86"
+          },
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "0.82",
+            "spread": "2.39"
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Placebo",
+            "val": "3.55",
+            "spread": "7.01"
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "1.30",
+            "spread": "3.37"
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "1.19",
+            "spread": "3.03"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in Erosion Score at Week 28 and Week 52",
+        "timeFrame": "Baseline and weeks 28/ET and 52/ET",
+        "unit": "units on a scale",
+        "denoms": {
+          "Placebo": "153",
+          "Peficitinib 100 mg": "164",
+          "Peficitinib 150 mg": "164"
+        },
+        "rows": [
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Placebo",
+            "val": "1.35",
+            "spread": "3.01"
+          },
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "0.63",
+            "spread": "2.03"
+          },
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "0.18",
+            "spread": "1.10"
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Placebo",
+            "val": "2.52",
+            "spread": "5.58"
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "0.82",
+            "spread": "3.14"
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "0.32",
+            "spread": "1.87"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving Change From Baseline in mTSS <= 0.5 at Week 28 and Week 52",
+        "timeFrame": "Baseline and week 28/ET and 52/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "153",
+          "Peficitinib 100 mg": "164",
+          "Peficitinib 150 mg": "164"
+        },
+        "rows": [
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Placebo",
+            "val": "45.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "67.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 28/ET",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "72.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Placebo",
+            "val": "42.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "64.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 52/ET",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "68.9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in DAS28-CRP Through Week 52",
+        "timeFrame": "Baseline, weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "units on a scale",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171",
+          "Placebo / Peficitinib 100 mg at Week 12": "37",
+          "Placebo / Peficitinib 150 mg at Week 12": "37",
+          "Placebo / Peficitinib 100 mg at Week 28": "39",
+          "Placebo / Peficitinib 150 mg at Week 28": "34"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.11",
+            "spread": "0.81"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-1.39",
+            "spread": "0.98"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-0.28",
+            "spread": "0.67"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-0.30",
+            "spread": "0.56"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-0.82",
+            "spread": "1.09"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-0.74",
+            "spread": "0.62"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.48",
+            "spread": "1.00"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-1.87",
+            "spread": "1.16"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-0.21",
+            "spread": "0.86"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-0.10",
+            "spread": "0.63"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-0.94",
+            "spread": "0.97"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-0.90",
+            "spread": "0.65"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.72",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.15",
+            "spread": "1.29"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.24",
+            "spread": "0.75"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.27",
+            "spread": "0.60"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.34",
+            "spread": "1.00"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.20",
+            "spread": "0.66"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.01",
+            "spread": "1.18"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.40",
+            "spread": "1.30"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-1.11",
+            "spread": "1.15"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-1.37",
+            "spread": "1.18"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.37",
+            "spread": "1.35"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.31",
+            "spread": "0.74"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.21",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.53",
+            "spread": "1.29"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-1.69",
+            "spread": "1.22"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-1.76",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.38",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.48",
+            "spread": "0.78"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.40",
+            "spread": "1.21"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.71",
+            "spread": "1.18"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.01",
+            "spread": "1.26"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.26",
+            "spread": "1.07"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.41",
+            "spread": "1.32"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.64",
+            "spread": "0.92"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.42",
+            "spread": "1.21"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.70",
+            "spread": "1.25"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.24",
+            "spread": "1.11"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.51",
+            "spread": "1.13"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.53",
+            "spread": "1.39"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.71",
+            "spread": "0.97"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.50",
+            "spread": "1.18"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.77",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.49",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.72",
+            "spread": "1.27"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.18",
+            "spread": "1.27"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.47",
+            "spread": "0.89"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.55",
+            "spread": "1.12"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.83",
+            "spread": "1.20"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.49",
+            "spread": "1.14"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.70",
+            "spread": "1.22"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.22",
+            "spread": "1.23"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.57",
+            "spread": "0.89"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.66",
+            "spread": "1.16"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.86",
+            "spread": "1.14"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.66",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.72",
+            "spread": "1.13"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.62",
+            "spread": "1.05"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.73",
+            "spread": "0.93"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.65",
+            "spread": "1.13"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.88",
+            "spread": "1.15"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.68",
+            "spread": "1.23"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.72",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.63",
+            "spread": "1.35"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.87",
+            "spread": "0.89"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.62",
+            "spread": "1.15"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.92",
+            "spread": "1.14"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.86",
+            "spread": "1.26"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.90",
+            "spread": "1.18"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.66",
+            "spread": "1.49"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.96",
+            "spread": "0.97"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.67",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.96",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.80",
+            "spread": "1.46"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.74",
+            "spread": "1.13"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.70",
+            "spread": "1.32"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.89",
+            "spread": "0.92"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.43",
+            "spread": "1.37"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.76",
+            "spread": "1.40"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.61",
+            "spread": "1.62"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.52",
+            "spread": "1.25"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.72",
+            "spread": "1.26"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.87",
+            "spread": "0.92"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in DAS28-ESR at Week 12",
+        "timeFrame": "Baseline and week 12/ET",
+        "unit": "units on a scale",
+        "denoms": {
+          "Placebo": "168",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "170"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "-0.51",
+            "spread": "1.11"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.66",
+            "spread": "1.22"
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.12",
+            "spread": "1.36"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Change From Baseline in DAS28-ESR Score Through Week 52",
+        "timeFrame": "Baseline, weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "units on a scale",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "170",
+          "Placebo / Peficitinib 100 mg at Week 12": "37",
+          "Placebo / Peficitinib 150 mg at Week 12": "37",
+          "Placebo / Peficitinib 100 mg at Week 28": "39",
+          "Placebo / Peficitinib 150 mg at Week 28": "34"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.07",
+            "spread": "0.83"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-1.37",
+            "spread": "1.02"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-0.26",
+            "spread": "0.66"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-0.26",
+            "spread": "0.59"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-0.87",
+            "spread": "1.08"
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-0.67",
+            "spread": "0.64"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.47",
+            "spread": "1.06"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-1.88",
+            "spread": "1.18"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-0.24",
+            "spread": "0.88"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-0.12",
+            "spread": "0.64"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.00",
+            "spread": "0.93"
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-0.85",
+            "spread": "0.76"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.68",
+            "spread": "1.21"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.18",
+            "spread": "1.32"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.24",
+            "spread": "0.76"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.25",
+            "spread": "0.59"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.40",
+            "spread": "0.99"
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.10",
+            "spread": "0.76"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-1.98",
+            "spread": "1.22"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.46",
+            "spread": "1.32"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-1.01",
+            "spread": "1.14"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-1.38",
+            "spread": "1.21"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.47",
+            "spread": "1.39"
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.21",
+            "spread": "0.82"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.23",
+            "spread": "1.27"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.60",
+            "spread": "1.35"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-1.61",
+            "spread": "1.23"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-1.78",
+            "spread": "1.26"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.45",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.37",
+            "spread": "0.81"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.43",
+            "spread": "1.28"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.78",
+            "spread": "1.25"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-1.94",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.24",
+            "spread": "1.16"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.47",
+            "spread": "1.31"
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.56",
+            "spread": "0.99"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.47",
+            "spread": "1.31"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.79",
+            "spread": "1.29"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.11",
+            "spread": "1.16"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.48",
+            "spread": "1.15"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-1.63",
+            "spread": "1.41"
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-1.62",
+            "spread": "1.07"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.56",
+            "spread": "1.31"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.87",
+            "spread": "1.27"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.39",
+            "spread": "1.26"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.68",
+            "spread": "1.30"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.27",
+            "spread": "1.34"
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.37",
+            "spread": "1.05"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.59",
+            "spread": "1.23"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.91",
+            "spread": "1.25"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.45",
+            "spread": "1.20"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.71",
+            "spread": "1.20"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.38",
+            "spread": "1.29"
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.54",
+            "spread": "1.02"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.70",
+            "spread": "1.22"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.96",
+            "spread": "1.20"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.60",
+            "spread": "1.34"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.78",
+            "spread": "1.11"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.71",
+            "spread": "1.16"
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.68",
+            "spread": "0.96"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.71",
+            "spread": "1.19"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-3.00",
+            "spread": "1.25"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.63",
+            "spread": "1.25"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.76",
+            "spread": "1.25"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.74",
+            "spread": "1.43"
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.78",
+            "spread": "1.04"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.64",
+            "spread": "1.20"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-3.01",
+            "spread": "1.22"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.80",
+            "spread": "1.36"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.88",
+            "spread": "1.23"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.72",
+            "spread": "1.58"
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.93",
+            "spread": "1.06"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.70",
+            "spread": "1.27"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-3.07",
+            "spread": "1.28"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.77",
+            "spread": "1.54"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.78",
+            "spread": "1.24"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.79",
+            "spread": "1.33"
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.85",
+            "spread": "1.08"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "-2.47",
+            "spread": "1.43"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "-2.86",
+            "spread": "1.44"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "-2.60",
+            "spread": "1.69"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "-2.56",
+            "spread": "1.34"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "-2.80",
+            "spread": "1.27"
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "-2.82",
+            "spread": "1.08"
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-CRP Score < 2.6 at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "7.7",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "31.4",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "35.1",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-CRP Score < 2.6 Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171",
+          "Placebo / Peficitinib 100 mg at Week 12": "37",
+          "Placebo / Peficitinib 150 mg at Week 12": "38",
+          "Placebo / Peficitinib 100 mg at Week 28": "39",
+          "Placebo / Peficitinib 150 mg at Week 28": "34"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "11.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "14.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "15.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "5.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "19.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "21.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "10.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "11.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "31.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "36.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "20.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "11.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "39.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "43.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "8.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "13.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "20.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "8.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "45.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "52.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "21.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "16.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "17.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "29.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "51.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "56.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "27.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "33.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "20.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "32.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "51.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "52.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "30.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "38.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "25.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "26.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "54.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "52.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "44.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "50.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "30.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "44.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "53.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "50.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "48.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "35.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "54.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "59.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "58.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "42.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "50.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "61.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "54.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "57.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "55.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "50.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "42.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "55.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "57.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "56.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "54.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "54.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "62.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "66.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "60.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "62.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "54.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "39.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "55.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "63.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "56.4",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "57.9",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "54.1",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "34.2",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "56.4",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "64.7",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-ESR Score < 2.6 at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "2.4",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "12.8",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "19.3",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-ESR Score < 2.6 Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171",
+          "Placebo / Peficitinib 100 mg at Week 12": "37",
+          "Placebo / Peficitinib 150 mg at Week 12": "38",
+          "Placebo / Peficitinib 100 mg at Week 28": "39",
+          "Placebo / Peficitinib 150 mg at Week 28": "34"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "4.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "5.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "2.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "8.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "12.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "2.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "2.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "13.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "19.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "5.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "5.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "18.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "24.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "0.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "10.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "10.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "2.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "22.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "33.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "5.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "10.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "7.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "5.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "28.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "31.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "5.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "27.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "12.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "5.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "30.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "32.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "11.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "22.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "12.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "8.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "33.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "41.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "22.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "30.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "15.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "26.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "32.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "40.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "13.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "37.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "13.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "24.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "37.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "36.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "20.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "35.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "22.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "30.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "34.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "37.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "17.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "24.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "25.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "30.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "33.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "40.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "21.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "39.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "34.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "36.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "38.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "42.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "27.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "36.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "26.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "39.4",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "34.9",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "38.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 12",
+            "val": "24.3",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 12",
+            "val": "31.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 100 mg at Week 28",
+            "val": "25.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Placebo / Peficitinib 150 mg at Week 28",
+            "val": "41.2",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-CRP Score <= 3.2 at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "12.4",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "47.1",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "57.9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-CRP Score <= 3.2 Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "22.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "24.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "36.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "44.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "47.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "59.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "55.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "63.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "62.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "69.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "67.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "71.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "67.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "76.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "65.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "70.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "69.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "73.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "76.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "80.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "70.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "82.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "73.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "78.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "71.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "77.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "66.9",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "71.3",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-ESR Score <= 3.2 at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "4.7",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "25.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "36.3",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving DAS28-ESR Score <= 3.2 Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "10.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "12.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "17.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "29.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "25.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "37.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "34.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "44.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "44.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "48.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "52.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "57.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "49.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "56.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "52.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "56.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "56.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "58.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "55.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "62.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "55.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.5",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "50.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "57.3",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a European League Against Rheumatism (EULAR) Good Response Using DAS28-CRP at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "10.1",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "43.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "55.6",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a EULAR Good Response Using DAS28-CRP Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "19.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "21.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "30.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "41.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "42.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "57.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "51.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "59.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "68.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "65.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "70.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "63.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "74.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "63.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "69.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "67.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "72.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "73.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "79.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "65.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "81.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "71.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "78.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "69.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "76.9",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "64.5",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "70.8",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a Good or Moderate EULAR Response Using DAS28-CRP at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "35.5",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "77.9",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "84.8",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a Good or Moderate EULAR Response Using DAS28-CRP Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "67.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "77.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "73.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "80.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "78.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "85.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "84.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "89.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "86.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "91.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "89.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "95.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "91.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "93.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "93.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "94.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "95.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "92.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "96.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "95.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "95.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "97.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "95.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "88.4",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "92.4",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a EULAR Good Response Using DAS28-ESR at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "4.1",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "23.8",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "34.5",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a EULAR Good Response Using DAS28-ESR Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "7.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "12.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "16.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "28.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "24.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "35.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "34.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "43.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "43.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "46.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "51.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "55.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "48.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "54.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "51.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "54.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "54.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "57.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "58.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "52.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "59.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "60.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "53.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "59.2",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "49.4",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "56.1",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a EULAR Good or Moderate Response Using DAS28-ESR at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "32.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "74.4",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "78.9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants With a EULAR Good or Moderate Response Using DAS28-ESR Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "55.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "68.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "72.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "76.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "75.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "80.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "80.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "87.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "82.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "92.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "87.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "91.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "88.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "91.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "90.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "92.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "94.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "92.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "96.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "94.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "95.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "93.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "94.6",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "86.0",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "90.6",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving ACR / EULAR Remission at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "0.6",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "5.8",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "9.9",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving ACR / EULAR Remission Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "1.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "1.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "1.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "3.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "6.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "10.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "9.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "12.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "11.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "14.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "11.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "18.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "14.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "20.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "17.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "25.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "17.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "27.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "19.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "20.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "16.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "20.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "17.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "21.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "21.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "26.5",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "19.2",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "23.4",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving Simplified Disease Activity Index (SDAI) Remission <=3.3 at Week 12",
+        "timeFrame": "Week 12/ET",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Placebo": "169",
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "",
+            "cat": "",
+            "group": "Placebo",
+            "val": "0.6",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "7.0",
+            "spread": ""
+          },
+          {
+            "class": "",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "14.0",
+            "spread": ""
+          }
+        ]
+      },
+      {
+        "type": "SECONDARY",
+        "title": "Percentage of Participants Achieving SDAI Remission Score <=3.3 Through Week 52",
+        "timeFrame": "Weeks 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52 and EOT",
+        "unit": "percentage of participants",
+        "denoms": {
+          "Peficitinib 100 mg": "172",
+          "Peficitinib 150 mg": "171"
+        },
+        "rows": [
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "1.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 4",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "2.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "3.0",
+            "spread": ""
+          },
+          {
+            "class": "Week 8",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "8.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "7.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 12",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "14.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "14.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 16",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "18.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "18.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 20",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "20.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "20.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 24",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "22.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "22.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 28",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "23.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "25.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 32",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "28.4",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "24.2",
+            "spread": ""
+          },
+          {
+            "class": "Week 36",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "32.9",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "31.6",
+            "spread": ""
+          },
+          {
+            "class": "Week 40",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "28.8",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "27.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 44",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "30.1",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "25.7",
+            "spread": ""
+          },
+          {
+            "class": "Week 48",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "32.5",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "30.3",
+            "spread": ""
+          },
+          {
+            "class": "Week 52",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "39.5",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 100 mg",
+            "val": "28.5",
+            "spread": ""
+          },
+          {
+            "class": "EOT",
+            "cat": "",
+            "group": "Peficitinib 150 mg",
+            "val": "35.1",
+            "spread": ""
+          }
+        ]
+      }
+    ]
+  }
+}

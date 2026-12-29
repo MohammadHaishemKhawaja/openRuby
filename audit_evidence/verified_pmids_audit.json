@@ -1,0 +1,743 @@
+{
+  "missing": [],
+  "pmids_by_file": {
+    "OpenRubyPaper1.md": [
+      "16755666",
+      "18438843",
+      "21238451",
+      "24357414",
+      "27935476",
+      "28721611",
+      "28855340",
+      "30793301",
+      "31552016",
+      "31653719",
+      "35108359",
+      "35456517",
+      "36145378",
+      "39674288",
+      "39805602",
+      "40000906",
+      "40336986",
+      "40864862",
+      "41123539",
+      "41124283",
+      "41770851",
+      "42528559",
+      "42637709"
+    ],
+    "OpenRubyPaper2.md": [
+      "17988971",
+      "18438843",
+      "19706789",
+      "20441802",
+      "21040809",
+      "22484690",
+      "26064888",
+      "27646989",
+      "31987472",
+      "32101625",
+      "32956652",
+      "35108359",
+      "40000906",
+      "41115147",
+      "41542094",
+      "42528559",
+      "42612877"
+    ],
+    "CLINICAL_VALIDATION_REPORT.md": [
+      "16785475",
+      "16986268",
+      "20937671",
+      "21305530",
+      "21360490",
+      "23841912",
+      "28199814",
+      "31036625",
+      "41288276"
+    ]
+  },
+  "articles": {
+    "16755666": {
+      "pmid": "16755666",
+      "first_author": "Samadfam R",
+      "authors_top3": "Samadfam R, Gallant MA, Miousse MC",
+      "journal": "J Rheumatol",
+      "year": "2006",
+      "vol": "33",
+      "pages": "1167-75",
+      "pub_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Implication of prostaglandin receptors in the accumulation of osteoprotegerin in human osteoblast cultures.",
+      "abstract": "Prostaglandins are important mediators in bone metabolism and in pathologies such as rheumatoid arthritis and osteoarthritis. We investigated the roles of cyclooxygenases (COX) and prostaglandin receptors in the accumulation of osteoprotegerin (OPG) in the supernatants of human osteoblasts in culture. Three different cellular models were used, the human osteosarcoma cell lines MG-63 and Saos-2, and primary cultures of human osteoblasts. OPG concentrations were determined by ELISA. RT-PCR analysis showed that, like primary human osteoblasts, MG-63 cells express DP, EP4, FP, IP, and TP receptors, whereas the Saos-2 cells lack IP. Concentration of OPG was highest in MG-63 cell supernatants (36 +/- 12.5 ng/ml), followed by human osteoblasts (12.77 +/- 2.2 ng/ml) and Saos-2 (3.6 +/- 0.76 ng/ml). COX inhibitors did not alter these values. Prostaglandin E2 and BW 245C (a synthetic DP receptor agonist) decreased OPG in the supernatants of human osteoblasts but not in immortalized cell lines. These effects were concentration-dependent and were inhibited by EP4 and DP receptor antagonists. Fluprostenol, an FP receptor agonist, increased the accumulation of OPG in MG-63 but not in primary human osteoblasts or Saos-2. Our results show that activation of EP4 or DP receptors decreased the accumulation of OPG in supernatants of osteoblasts in culture, and suggest that these receptors could be interesting pharmacological targets in bone diseases. They also demonstrate important differences between primary osteoblasts and immortalized cell lines, both in the distribution and in the effects mediated by prostaglandin receptors."
+    },
+    "16785475": {
+      "pmid": "16785475",
+      "first_author": "Kremer JM",
+      "authors_top3": "Kremer JM, Genant HK, Moreland LW",
+      "journal": "Ann Intern Med",
+      "year": "2006",
+      "vol": "144",
+      "pages": "865-76",
+      "pub_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Effects of abatacept in patients with methotrexate-resistant active rheumatoid arthritis: a randomized trial.",
+      "abstract": "The selective co-stimulation modulator abatacept demonstrated efficacy for treating rheumatoid arthritis in early clinical studies. To evaluate the effects of abatacept in patients with persistent, active rheumatoid arthritis despite methotrexate treatment. One-year, multicenter, randomized, double-blind, placebo-controlled trial (November 2002 to October 2004). 116 centers worldwide. 652 patients with active rheumatoid arthritis despite methotrexate treatment. Once-monthly infusion of a fixed dose of abatacept, approximately 10 mg/kg of body weight, or placebo. Co-primary end points were a 20% improvement in American College of Rheumatology (ACR) response criteria (ACR 20) at 6 months, clinically meaningful improvements in physical function, and change from baseline in joint erosion score at 1 year. Four hundred thirty-three and 219 patients were randomly assigned to abatacept or placebo, respectively, and 385 (89%) and 162 (74%), respectively, completed 1 year of treatment. In a modified intention-to-treat analysis, 6-month ACR 20, ACR 50, and ACR 70 responses were 67.9% for abatacept versus 39.7% for placebo (difference, 28.2 percentage points [95% CI, 19.8 to 36.7 percentage points]), 39.9% for abatacept versus 16.8% for placebo (difference, 23.0 percentage points [CI, 15.0 to 31.1 percentage points]), and 19.8% for abatacept versus 6.5% for placebo (difference, 13.3 percentage points [CI, 7.0 to 19.5 percentage points]), respectively. At 1 year, the responses increased to 73.1% for abatacept versus 39.7% for placebo (difference, 33.4 percentage points [CI, 25.1 to 41.7 percentage points]), 48.3% for abatacept versus 18.2% for placebo (difference, 30.1 percentage points [CI, 21.8 to 38.5 percentage points]), and 28.8% for abatacept versus 6.1% for placebo (difference, 22.7 percentage points [CI, 15.6 to 29.8 percentage points]), respectively (P < 0.001 for all). Physical function significantly improved in 63.7% versus 39.3% of patients (P < 0.001). At 1 year, abatacept statistically significantly slowed the progression of structural joint damage compared with placebo. Abatacept-treated patients had a similar incidence of adverse events (87.3% vs. 84.0%; difference, 3.3 percentage points [CI, -2.5 to 9.1 percentage points]) and a higher incidence of prespecified serious infections (2.5% vs. 0.9%; difference, 1.6 percentage points [CI, -0.3 to 3.6 percentage points]) and infusion reactions (acute, 8.8% vs. 4.1%; difference, 4.7 percentage points [CI, 0.9 to 8.4 percentage points]; peri-infusional, 24.5% vs. 16.9%; difference, 7.6 percentage points [CI, 1.2 to 14.0 percentage points]) compared with placebo recipients. The study involved only 1 group of patients over 1 year. Abatacept statistically significantly reduced disease activity in patients with rheumatoid arthritis and an inadequate response to methotrexate. Longer treatment in different patient populations is needed to establish its appropriate role in rheumatoid arthritis."
+    },
+    "16986268": {
+      "pmid": "16986268",
+      "first_author": "Rullmann JA",
+      "authors_top3": "Rullmann JA, Struemper H, Defranoux NA",
+      "journal": "Syst Biol (Stevenage)",
+      "year": "2005",
+      "vol": "152",
+      "pages": "256-62",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Systems biology for battling rheumatoid arthritis: application of the Entelos PhysioLab platform.",
+      "abstract": "A large-scale mathematical model, the Entelos Rheumatoid Arthritis (RA) PhysioLab platform, has been developed to describe the inflammatory and erosive processes in afflicted joints of people suffering from RA. The platform represents the life cycle of inflammatory cells, endothelium, synovial fibroblasts, and chondrocytes, as well as their products and interactions. The interplay between these processes culminates in clinically relevant measures for inflammation and erosion. The simulation model is deterministic, which allows tracing back the mechanism of action for a particular simulation result. Different patient phenotypes are represented by different virtual patients. The RA PhysioLab platform has been used to systematically and quantitatively study the predicted therapeutic effect of modulating several molecular targets, which resulted in a ranking of putative drug targets and a workflow to confirm the simulations experimentally. In addition, critical pathways were identified that drive the predicted disease outcome. Within these pathways, targets were identified from public literature that were not previously associated with arthritis. The model provides insights into the biology of RA and can be used as a platform for hypothesis-driven research. Case studies of therapies directed against IL-12 and IL-15 illustrate the approach, with emphasis on the analysis of system dynamics."
+    },
+    "17988971": {
+      "pmid": "17988971",
+      "first_author": "Battaglino RA",
+      "authors_top3": "Battaglino RA, Pham L, Morse LR",
+      "journal": "Bone",
+      "year": "2008",
+      "vol": "42",
+      "pages": "180-92",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "NHA-oc/NHA2: a mitochondrial cation-proton antiporter selectively expressed in osteoclasts.",
+      "abstract": "Bone resorption is regulated by a complex system of hormones and cytokines that cause osteoblasts/stromal cells and lymphocytes to produce factors including RANKL, that ultimately result in the differentiation and activation of osteoclasts, the bone resorbing cells. We used a microarray approach to identify genes upregulated in RANKL-stimulated osteoclast precursor cells. Osteoclast expression was confirmed by multiple tissue Northern and in situ hybridization analysis. Gene function studies were carried out by siRNA analysis. We identified a novel gene, which we termed nha-oc/NHA2, which is strongly upregulated during RANKL-induced osteoclast differentiation in vitro and in vivo. nha-oc/NHA2 encodes a novel cation-proton antiporter (CPA) and is the mouse orthologue of a human gene identified in a database search: HsNHA2. nha-oc/NHA2 is selectively expressed in osteoclasts. NHA-oc/NHA2 protein localizes to the mitochondria, where it mediates Na(+)-dependent changes in mitochondrial pH and Na(+) acetate induced mitochondrial passive swelling. RNA silencing of nha-oc/nha2 reduces osteoclast differentiation and resorption, suggesting a role for NHA-oc/NHA2 in these processes. nha-oc/NHA2 therefore is a novel member of the CPA family and is the first mitochondrial NHA characterized to date. nha-oc/NHA2 is also unique in that it is the first eukaryotic and tissue-specific CPA2 characterized to date. NHA-oc/NHA2 displays the expected activities of a bona fide CPA and plays a key role(s) in normal osteoclast differentiation and function."
+    },
+    "18438843": {
+      "pmid": "18438843",
+      "first_author": "Morgan AW",
+      "authors_top3": "Morgan AW, Haroon-Rashid L, Martin SG",
+      "journal": "Arthritis Rheum",
+      "year": "2008",
+      "vol": "58",
+      "pages": "1275-83",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "The shared epitope hypothesis in rheumatoid arthritis: evaluation of alternative classification criteria in a large UK Caucasian cohort.",
+      "abstract": "Many classification systems for the HLA-DRB1 allelic association with rheumatoid arthritis (RA) have been reported, but few have been validated in additional populations. We sought to evaluate 3 different DRB1 allele classification systems in a large cohort of Caucasian RA patients and control subjects in the UK. HLA-DRB1 typing was undertaken in 1,325 Caucasian RA patients and 462 healthy Caucasian controls who were residents of the UK. Logistic regression analyses were performed to investigate the different classification systems. We confirmed the association between the susceptibility alleles S2 and S3P, as proposed by Tezenas du Montcel, and the presence of RA in UK Caucasians. A significant hierarchy of risk was observed within the S3P allele group. There was no evidence of a significant association between DRB1*1001 and RA. Our data did not support the hypothesis that an isoleucine at position 67 conferred protection against RA, other than in contrast to the susceptibility alleles. However, the presence of an aspartic acid at amino acid 70 did appear to confer some degree of protection. We were unable to fully substantiate any of the 3 recent revisions of the shared epitope hypothesis in this large cohort of Caucasian RA patients and control subjects in the UK. This reinforces the importance of evaluating disease susceptibility alleles in different Caucasian populations as well as in other ethnic groups. In particular, it will be important to clarify the precise DRB1 association in a given population before DRB1 genotyping is incorporated into clinical diagnostic or treatment algorithms."
+    },
+    "19706789": {
+      "pmid": "19706789",
+      "first_author": "Panda D",
+      "authors_top3": "Panda D, Goltzman D, J\u00fcppner H",
+      "journal": "Am J Physiol Endocrinol Metab",
+      "year": "2009",
+      "vol": "297",
+      "pages": "E1125-36",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "TIP39/parathyroid hormone type 2 receptor signaling is a potent inhibitor of chondrocyte proliferation and differentiation.",
+      "abstract": "Tuberoinfundibular peptide of 39 residues (TIP39) is a member of the parathyroid hormone (PTH) family of peptide hormones that exerts its function by interacting with the PTH type 2 receptor (PTH2R). Presently, no known function has been attributed to this signaling pathway in the developing skeleton. We observed that TIP39 and PTH2R were present in the newborn mouse growth plate, with the receptor localizing in the resting zone whereas ligand expression was restricted exclusively in prehypertrophic and hypertrophic chondrocytes. By 8 wk of life, PTH2R, and to a lesser degree TIP39, immunoreactivity was present in articular chondrocytes. We therefore sought to investigate the role of TIP39/PTH2R signaling in chondrocytes by generating stably transfected CFK2 chondrocytic cells overexpressing PTH2R (CFK2R). TIP39 treatment of CFK2R clones in culture inhibited their proliferation by restricting cells at the G(0)/G(1) phase of the cell cycle, coupled with decreased expression and activity of cyclin-dependent kinases Cdk2 and Cdk4, while p21, an inhibitor of Cdks, was upregulated. In addition, TIP39 treatment decreased expression of differentiation markers in these cells associated with marked alterations in extracellular matrix and metalloproteinase expression. Transcription of Sox9, the master regulator of cartilage differentiation, was reduced in TIP39-treated CFK2R clones. Moreover, Sox9 promoter activity, as measured by luciferase reporter assay, was markedly diminished after TIP39 treatment. In summary, our results show that TIP39/PTH2R signaling inhibits proliferation and alters differentiation of chondrocytes by modulating SOX9 expression, thereby substantiating the functional significance of this signaling pathway in chondrocyte biology."
+    },
+    "20441802": {
+      "pmid": "20441802",
+      "first_author": "Hofstetter W",
+      "authors_top3": "Hofstetter W, Siegrist M, Simonin A",
+      "journal": "Bone",
+      "year": "2010",
+      "vol": "47",
+      "pages": "331-40",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Sodium/hydrogen exchanger NHA2 in osteoclasts: subcellular localization and role in vitro and in vivo.",
+      "abstract": "NHA2 was recently identified as a novel sodium/hydrogen exchanger which is strongly upregulated during RANKL-induced osteoclast differentiation. Previous in vitro studies suggested that NHA2 is a mitochondrial transporter required for osteoclast differentiation and bone resorption. Due to the lack of suitable antibodies, NHA2 was studied only on RNA level thus far. To define the protein's role in osteoclasts in vitro and in vivo, we generated NHA2-deficient mice and raised several specific NHA2 antibodies. By confocal microscopy and subcellular fractionation studies, NHA2 was found to co-localize with the late endosomal and lysosomal marker LAMP1 and the V-ATPase a3 subunit, but not with mitochondrial markers. Immunofluorescence studies and surface biotinylation experiments further revealed that NHA2 was highly enriched in the plasma membrane of osteoclasts, localizing to the basolateral membrane of polarized osteoclasts. Despite strong upregulation of NHA2 during RANKL-induced osteoclast differentiation, however, structural parameters of bone, quantified by high-resolution microcomputed tomography, were not different in NHA2-deficient mice compared to wild-type littermates. In addition, in vitro RANKL stimulation of bone marrow cells isolated from wild-type and NHA2-deficient mice yielded no differences in osteoclast development and activity. Taken together, we show that NHA2 is a RANKL-induced plasmalemmal sodium/hydrogen exchanger in osteoclasts. However, our data from NHA2-deficient mice suggest that NHA2 is dispensable for osteoclast differentiation and bone resorption both in vitro and in vivo."
+    },
+    "20937671": {
+      "pmid": "20937671",
+      "first_author": "Tak PP",
+      "authors_top3": "Tak PP, Rigby WF, Rubbert-Roth A",
+      "journal": "Ann Rheum Dis",
+      "year": "2011",
+      "vol": "70",
+      "pages": "39-46",
+      "pub_types": [
+        "Clinical Trial, Phase II",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Inhibition of joint damage and improved clinical outcomes with rituximab plus methotrexate in early active rheumatoid arthritis: the IMAGE trial.",
+      "abstract": "Rituximab is an effective treatment in patients with established rheumatoid arthritis (RA). The objective of the IMAGE study was to determine the efficacy of rituximab in the prevention of joint damage and its safety in combination with methotrexate (MTX) in patients initiating treatment with MTX. In this double-blind randomised controlled phase III study, 755 MTX-na\u00efve patients with active RA were randomly assigned to MTX alone, rituximab 2\u00d7500 mg + MTX or rituximab 2\u00d71000 mg + MTX. The primary end point at week 52 was the change in joint damage measured using a Genant-modified Sharp score. 249, 249 and 250 patients were randomly assigned to MTX alone, rituximab 2\u00d7500 mg + MTX or rituximab 2\u00d71000 mg + MTX, respectively. At week 52, treatment with rituximab 2\u00d71000 mg + MTX compared with MTX alone was associated with a reduction in progression of joint damage (mean change in total modified Sharp score 0.359 vs 1.079; p=0.0004) and an improvement in clinical outcomes (ACR50 65% vs 42%; p<0.0001); rituximab 2\u00d7500 mg + MTX improved clinical outcomes (ACR50 59% vs 42%; p<0.0001) compared with MTX alone but did not significantly reduce the progression of joint damage. Safety outcomes were similar between treatment groups. Treatment with rituximab 2\u00d71000 mg in combination with MTX is an effective therapy for the treatment of patients with MTX-na\u00efve RA. ClinicalTrials.gov identifier NCT00299104."
+    },
+    "21040809": {
+      "pmid": "21040809",
+      "first_author": "Lee NJ",
+      "authors_top3": "Lee NJ, Nguyen AD, Enriquez RF",
+      "journal": "Bone",
+      "year": "2011",
+      "vol": "48",
+      "pages": "461-7",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Osteoblast specific Y1 receptor deletion enhances bone mass.",
+      "abstract": "Neuropeptide Y, Y1 receptors are found in neuronal as well as bone tissue and Y1 signalling has been implicated in the regulation of bone mass. However, the contribution of Y1 receptors located in these different tissues, particularly that of the bone-specific Y1 receptors, to the regulation of bone homeostasis is unclear. Here we demonstrate that osteoblast-specific Y1 receptor deletion resulted in a marked increase in femoral cancellous bone volume, trabecular thickness and trabecular number. This is the result of elevated osteoblast activity as shown by increased mineral apposition rate and bone formation rate, and is associated with an upregulation in the mRNA expression levels of alkaline phosphatase, osteocalcin and dentin matrix protein-1. Furthermore, osteoblastic Y1 receptor deletion also led to increased mineral apposition rate on both the endocortical and the periosteal surfaces resulting in increased femoral diameter. Together these data demonstrate a direct role for the Y1 receptor on osteoblasts in the regulation of osteoblast activity and bone formation in vivo and suggest that targeting Y1 receptor signalling directly in the bone may have potential therapeutic implications for stimulating bone accrual in diseases such as osteoporosis."
+    },
+    "21238451": {
+      "pmid": "21238451",
+      "first_author": "Onozawa Y",
+      "authors_top3": "Onozawa Y, Komai T, Oda T",
+      "journal": "Eur J Pharmacol",
+      "year": "2011",
+      "vol": "654",
+      "pages": "315-9",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Activation of T cell death-associated gene 8 attenuates inflammation by negatively regulating the function of inflammatory cells.",
+      "abstract": "T cell death-associated gene 8 (TDAG8) is a G-protein-coupled receptor identified by differential mRNA display during thymocyte apoptosis induced by T cell receptor engagement. To examine the physiological role of an orphan G-protein-coupled receptor TDAG8 in inflammation, we studied various immune-mediated inflammatory disease models using TDAG8-deficient mice. We found that TDAG8-deficient mice showed significant exacerbation of anti-type II collagen antibody-induced arthritis and delayed-type hypersensitivity, and showed a slight exacerbation of collagen-induced arthritis. These results suggest that TDAG8 acts as a negative regulator of inflammation."
+    },
+    "21305530": {
+      "pmid": "21305530",
+      "first_author": "Meeuwisse CM",
+      "authors_top3": "Meeuwisse CM, van der Linden MP, Rullmann TA",
+      "journal": "Arthritis Rheum",
+      "year": "2011",
+      "vol": "63",
+      "pages": "1265-73",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Identification of CXCL13 as a marker for rheumatoid arthritis outcome using an in silico model of the rheumatic joint.",
+      "abstract": "Rheumatoid arthritis (RA) is characterized by inflammation and joint destruction, with the degree of damage varying greatly among patients. Prediction of disease severity using known clinical and serologic risk factors is inaccurate. This study was undertaken to identify new serologic markers for RA severity using an in silico model of the rheumatic joint. An in silico model of a prototypical rheumatic joint was used to predict candidate markers associated with erosiveness. The following 4 markers were chosen for validation: tartrate-resistant acid phosphatase 5b (TRAP-5b), N-telopeptide of type I collagen (NTX), angiopoietin 2 (Ang-2), and CXCL13. Serum from 74 RA patients was used to study whether radiologic joint destruction (total erosion score and total Sharp/van der Heijde score [SHS]) after 4 years of disease was associated with serum levels at the time of diagnosis. Serum marker levels were determined using enzyme-linked immunosorbent assays. For confirmation, baseline serum levels were analyzed for an association with progression of joint damage over 7 years of followup in a cohort of 155 patients with early RA. Comparison of high and low quartiles of erosion score and SHS at 4 years showed a difference in baseline serum CXCL13 level (P = 0.011 and P = 0.018, respectively). In the confirmation cohort, elevated baseline CXCL13 levels were associated with increased rates of joint destruction during 7 years of followup (P < 0.001 unadjusted and P \u2264 0.004 with adjustment for C-reactive protein level). Analyzing anti-CCP-2-positive and anti-CCP-2\u2013negative RA separately yielded a significant result only in the anti-CCP-2-negative group (P \u2264 0.001). Our findings indicate that CXCL13 is a novel serologic marker predictive of RA severity.This marker was identified with the help of an in silicomodel of the RA joint."
+    },
+    "21360490": {
+      "pmid": "21360490",
+      "first_author": "Kremer JM",
+      "authors_top3": "Kremer JM, Blanco R, Brzosko M",
+      "journal": "Arthritis Rheum",
+      "year": "2011",
+      "vol": "63",
+      "pages": "609-21",
+      "pub_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Tocilizumab inhibits structural joint damage in rheumatoid arthritis patients with inadequate responses to methotrexate: results from the double-blind treatment phase of a randomized placebo-controlled trial of tocilizumab safety and prevention of structural joint damage at one year.",
+      "abstract": "To assess the efficacy and safety of tocilizumab plus methotrexate (MTX) versus MTX alone in preventing structural joint damage and improving physical function and disease activity in patients with moderate-to-severe rheumatoid arthritis and inadequate responses to MTX. A total of 1,196 patients were enrolled in a 2-year, randomized, double-blind, placebo-controlled trial. Patients received tocilizumab (8 mg/kg or 4 mg/kg) or placebo every 4 weeks plus MTX. Rescue treatment was available from week 16. Results from year 1 are presented. Mean change in the total Genant-modified Sharp score was 0.29 and 0.34 with tocilizumab 8 mg/kg plus MTX and 4 mg/kg plus MTX, respectively, versus 1.13 with placebo plus MTX (P < 0.0001 for both comparisons). Analysis of variance of the area under the curve for change from baseline in the disability index of the Health Assessment Questionnaire showed greater decreases with tocilizumab 8 mg/kg and 4 mg/kg (-144.1 and -128.4 units, respectively) than with placebo (-58.1 units; P < 0.0001 for both comparisons). Proportions of patients with American College of Rheumatology 20%, 50%, and 70% improvement and with Disease Activity Score in 28 joints remission were higher in those receiving 8 mg/kg tocilizumab than in those receiving placebo (P < 0.0001 for all comparisons). The safety profile of tocilizumab was consistent with the profiles in previous studies. Infections were the most common adverse and serious adverse events. The findings of this study show that tocilizumab plus MTX results in greater inhibition of joint damage and improvement in physical function than does MTX alone. Tocilizumab has a well-characterized safety profile."
+    },
+    "22484690": {
+      "pmid": "22484690",
+      "first_author": "Sousa DM",
+      "authors_top3": "Sousa DM, Baldock PA, Enriquez RF",
+      "journal": "Bone",
+      "year": "2012",
+      "vol": "51",
+      "pages": "8-16",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Neuropeptide Y Y1 receptor antagonism increases bone mass in mice.",
+      "abstract": "The neuropeptide Y system has emerged as one of the major neural signalling pathways regulating bone homeostasis. Absence of Y1 receptor signalling from bone forming osteoblasts is responsible for an enhancement on bone mass in mice, suggesting that pharmacological blockade of Y1 receptors may offer a novel anabolic treatment option for improving bone mass. Here we show that oral administration of the selective Y1 receptor antagonist BIBO3304 for 8 weeks dose-dependently increases bone mass in mice. Histomorphometric analysis revealed a significant 1.5-fold increase in cancellous bone volume in the femora of mice treated with BIBO3304. Furthermore, bone microarchitecture was improved, with greater trabecular number and trabecular thickness. This increase in bone mass was associated with a significant increase in bone anabolic activity of osteoblasts and, interestingly, was evident despite a coincident increase in bone resorption, as evidenced by an increase in the number of the osteolytic osteoclasts. Changes were also evident in cortical bone, with a significant increase in periosteal mineral apposition rate. Importantly, no adverse extra-skeletal side effects were observed through Y1 receptor antagonism over the 8-week treatment period, with no effects of even the higher BIBO3304 dose on body weight, adiposity, energy metabolism or circulating corticosterone levels. Taken together, this work describes the first NPY-based anabolic treatment for improving bone mass, and highlights the therapeutic potential of blocking Y1 receptor signalling for the prevention of, or recovery from, degenerative skeletal diseases."
+    },
+    "23841912": {
+      "pmid": "23841912",
+      "first_author": "Schmidt BJ",
+      "authors_top3": "Schmidt BJ, Casey FP, Paterson T",
+      "journal": "BMC Bioinformatics",
+      "year": "2013",
+      "vol": "14",
+      "pages": "221",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Alternate virtual populations elucidate the type I interferon signature predictive of the response to rituximab in rheumatoid arthritis.",
+      "abstract": "Mechanistic biosimulation can be used in drug development to form testable hypotheses, develop predictions of efficacy before clinical trial results are available, and elucidate clinical response to therapy. However, there is a lack of tools to simultaneously (1) calibrate the prevalence of mechanistically distinct, large sets of virtual patients so their simulated responses statistically match phenotypic variability reported in published clinical trial outcomes, and (2) explore alternate hypotheses of those prevalence weightings to reflect underlying uncertainty in population biology. Here, we report the development of an algorithm, MAPEL (Mechanistic Axes Population Ensemble Linkage), which utilizes a mechanistically-based weighting method to match clinical trial statistics. MAPEL is the first algorithm for developing weighted virtual populations based on biosimulation results that enables the rapid development of an ensemble of alternate virtual population hypotheses, each validated by a composite goodness-of-fit criterion. Virtual patient cohort mechanistic biosimulation results were successfully calibrated with an acceptable composite goodness-of-fit to clinical populations across multiple therapeutic interventions. The resulting virtual populations were employed to investigate the mechanistic underpinnings of variations in the response to rituximab. A comparison between virtual populations with a strong or weak American College of Rheumatology (ACR) score in response to rituximab suggested that interferon \u03b2 (IFN\u03b2) was an important mechanistic contributor to the disease state, a signature that has previously been identified though the underlying mechanisms remain unclear. Sensitivity analysis elucidated key anti-inflammatory properties of IFN\u03b2 that modulated the pathophysiologic state, consistent with the observed prognostic correlation of baseline type I interferon measurements with clinical response. Specifically, the effects of IFN\u03b2 on proliferation of fibroblast-like synoviocytes and interleukin-10 synthesis in macrophages each partially counteract reductions in synovial inflammation imparted by rituximab. A multianalyte biomarker panel predictive for virtual population therapeutic responses suggested population dependencies on B cell-dependent mediators as well as additional markers implicating fibroblast-like synoviocytes. The results illustrate how the MAPEL algorithm can leverage knowledge of cellular and molecular function through biosimulation to propose clear mechanistic hypotheses for differences in clinical populations. Furthermore, MAPEL facilitates the development of multianalyte biomarkers prognostic of patient responses in silico."
+    },
+    "24357414": {
+      "pmid": "24357414",
+      "first_author": "Yang Y",
+      "authors_top3": "Yang Y, Bhandari KH, Panahifar A",
+      "journal": "Pharm Res",
+      "year": "2014",
+      "vol": "31",
+      "pages": "1146-57",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Synthesis, characterization and biodistribution studies of (125)I-radioiodinated di-PEGylated bone targeting salmon calcitonin analogue in healthy rats.",
+      "abstract": "The objective of this study was to prepare a bisphosphonate (BP) mediated bone targeting di-PEGylated salmon calcitonin analogue sCT-2(PEG-BP) as a novel bone targeting pharmaceutical. HPLC was used for isolation of sCT-2(PEG-BP) from the reaction mixture, followed by determination of possible PEGylation sites by trypsin digestion. Stability of the compound over time, bone mineral affinity using hydroxyapatite, and biodistribution in normal rats after radiolabeling of sCT-2(PEG-BP) or control sCT with (125)I was evaluated. PEGylated sCT analogues were synthesized, and sCT-2(PEG-BP) was isolated by HPLC and confirmed by MALDI-TOF and ICP-MS. MALDI-TOF analysis of trypsinized fragments suggested Cys(1) (or Lys(11)) and Lys(18) to be the two PEGylation sites. Bone mineral affinity test showed sCT-2(PEG-BP) or (125)I-sCT-2(PEG-BP) exhibited significantly increased bone mineral affinity over sCT or (125)I-sCT, respectively. sCT-2(PEG-BP) remained stable for at least 1\u00a0month. In vivo biodistribution study showed significantly increased bone retention and prolonged plasma circulation time for sCT-2(PEG-BP) compared to the control sCT. Those results support sCT-2(PEG-BP) as a promising new drug candidate for the treatment of resorptive and/or maladaptive bone conditions, such as Osteoporosis, Osteoarthritis, Rheumatoid Arthritis, Paget's disease and bone cancers."
+    },
+    "26064888": {
+      "pmid": "26064888",
+      "first_author": "Yin G",
+      "authors_top3": "Yin G, Li Y, Yang M",
+      "journal": "Biomed Res Int",
+      "year": "2015",
+      "vol": "2015",
+      "pages": "240210",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Pim-2/mTORC1 Pathway Shapes Inflammatory Capacity in Rheumatoid Arthritis Synovial Cells Exposed to Lipid Peroxidations.",
+      "abstract": "Rheumatoid arthritis is a systemic autoimmune disease characterized by chronic inflammation of multiple joints, with disruption of joint cartilage. The proliferation of synovial fibroblasts in response to multiple inflammation factors is central to the pathogenesis of rheumatoid arthritis. Our previous studies showed that 4-HNE may induce synovial intrinsic inflammations by activating NF-\u03baB pathways and lead to cell apoptosis. However, the molecular mechanisms of how synovial NF-\u03baB activation is modulated are not fully understood. Here, the present findings demonstrated that 4-HNE may induce synovial intrinsic inflammations by mTORC1 inactivation. While ectopic activation of mTORC1 pathway by the overexpression of Pim-2 may disrupt the initiation of inflammatory reactions and maintain synovial homeostasis, our findings will help to uncover novel signaling pathways between inflammations and oxidative stress in rheumatoid arthritis development and imply that Pim-2/mTORC1 pathway may be critical for the initiation of inflammatory reactions in human rheumatoid arthritis synovial cells."
+    },
+    "27646989": {
+      "pmid": "27646989",
+      "first_author": "Sousa DM",
+      "authors_top3": "Sousa DM, Concei\u00e7\u00e3o F, Silva DI",
+      "journal": "Sci Rep",
+      "year": "2016",
+      "vol": "6",
+      "pages": "33470",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Ablation of Y1 receptor impairs osteoclast bone-resorbing activity.",
+      "abstract": "Y1 receptor (Y1R)-signalling pathway plays a pivotal role in the regulation of bone metabolism. The lack of Y1R-signalling stimulates bone mass accretion that has been mainly attributed to Y1R disruption from bone-forming cells. Still, the involvement of Y1R-signalling in the control of bone-resorbing cells remained to be explored. Therefore, in this study we assessed the role of Y1R deficiency in osteoclast formation and resorption activity. Here we demonstrate that Y1R germline deletion (Y1R(-/-)) led to increased formation of highly multinucleated (n\u2009>\u20098) osteoclasts and enhanced surface area, possibly due to monocyte chemoattractant protein-1 (MCP-1) overexpression regulated by RANKL-signalling. Interestingly, functional studies revealed that these giant Y1R(-/-) multinucleated cells produce poorly demineralized eroded pits, which were associated to reduce expression of osteoclast matrix degradation markers, such as tartrate-resistant acid phosphatase-5b (TRAcP5b), matrix metalloproteinase-9 (MMP-9) and cathepsin-K (CTSK). Tridimensional (3D) morphologic analyses of resorption pits, using an in-house developed quantitative computational tool (BonePit), showed that Y1R(-/-) resorption pits displayed a marked reduction in surface area, volume and depth. Together, these data demonstrates that the lack of Y1Rs stimulates the formation of larger multinucleated osteoclasts in vitro with reduced bone-resorbing activity, unveiling a novel therapeutic option for osteoclastic bone diseases based on Y1R-signalling ablation."
+    },
+    "27935476": {
+      "pmid": "27935476",
+      "first_author": "Clarke PA",
+      "authors_top3": "Clarke PA, Ortiz-Ruiz MJ, TePoele R",
+      "journal": "Elife",
+      "year": "2016",
+      "vol": "5",
+      "pages": "",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Assessing the mechanism and therapeutic potential of modulators of the human Mediator complex-associated protein kinases.",
+      "abstract": "Mediator-associated kinases CDK8/19 are context-dependent drivers or suppressors of tumorigenesis. Their inhibition is predicted to have pleiotropic effects, but it is unclear whether this will impact on the clinical utility of CDK8/19 inhibitors. We discovered two series of potent chemical probes with high selectivity for CDK8/19. Despite pharmacodynamic evidence for robust on-target activity, the compounds exhibited modest, though significant, efficacy against human tumor lines and patient-derived xenografts. Altered gene expression was consistent with CDK8/19 inhibition, including profiles associated with super-enhancers, immune and inflammatory responses and stem cell function. In a mouse model expressing oncogenic beta-catenin, treatment shifted cells within hyperplastic intestinal crypts from a stem cell to a transit amplifying phenotype. In two species, neither probe was tolerated at therapeutically-relevant exposures. The complex nature of the toxicity observed with two structurally-differentiated chemical series is consistent with on-target effects posing significant challenges to the clinical development of CDK8/19 inhibitors."
+    },
+    "28199814": {
+      "pmid": "28199814",
+      "first_author": "Taylor PC",
+      "authors_top3": "Taylor PC, Keystone EC, van der Heijde D",
+      "journal": "N Engl J Med",
+      "year": "2017",
+      "vol": "376",
+      "pages": "652-662",
+      "pub_types": [
+        "Clinical Trial, Phase III",
+        "Comparative Study",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Baricitinib versus Placebo or Adalimumab in Rheumatoid Arthritis.",
+      "abstract": "Baricitinib is an oral, reversible inhibitor of the Janus kinases JAK1 and JAK2 that may have therapeutic value in patients with rheumatoid arthritis. We conducted a 52-week, phase 3, double-blind, placebo- and active-controlled trial in which 1307 patients with active rheumatoid arthritis who were receiving background therapy with methotrexate were randomly assigned to one of three regimens in a 3:3:2 ratio: placebo (switched to baricitinib after 24 weeks), 4 mg of baricitinib once daily, or 40 mg of adalimumab (an anti-tumor necrosis factor \u03b1 monoclonal antibody) every other week. End-point measures evaluated after adjustment for multiplicity included 20% improvement according to the criteria of the American College of Rheumatology (ACR20 response) (the primary end point), the Disease Activity Score for 28 joints (DAS28), the Health Assessment Questionnaire-Disability Index, and the Simplified Disease Activity Index at week 12, as well as radiographic progression of joint damage as measured by the van der Heijde modification of the total Sharp score (mTSS) (range, 0 to 448, with higher scores indicating greater structural joint damage) at week 24. More patients had an ACR20 response at week 12 with baricitinib than with placebo (primary end point, 70% vs. 40%, P<0.001). All major secondary objectives were met, including inhibition of radiographic progression of joint damage, according to the mTSS at week 24 with baricitinib versus placebo (mean change from baseline, 0.41 vs. 0.90; P<0.001) and an increased ACR20 response rate at week 12 with baricitinib versus adalimumab (70% vs. 61%, P=0.014). Adverse events, including infections, were more frequent through week 24 with baricitinib and adalimumab than with placebo. Cancers were reported in five patients (two who received baricitinib and three who received placebo). Baricitinib was associated with reductions in neutrophil counts and increases in levels of creatinine and low-density lipoprotein cholesterol. In patients with rheumatoid arthritis who had had an inadequate response to methotrexate, baricitinib was associated with significant clinical improvements as compared with placebo and adalimumab. (Funded by Eli Lilly and Incyte; ClinicalTrials.gov number, NCT01710358 .)."
+    },
+    "28721611": {
+      "pmid": "28721611",
+      "first_author": "Yang Y",
+      "authors_top3": "Yang Y, Aghazadeh-Habashi A, Panahifar A",
+      "journal": "Drug Deliv Transl Res",
+      "year": "2017",
+      "vol": "7",
+      "pages": "482-496",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Bone-targeting parathyroid hormone conjugates outperform unmodified PTH in the anabolic treatment of osteoporosis in rats.",
+      "abstract": "Synthetic parathyroid hormone (PTH) is clinically indicated for the treatment of osteoporosis, through its anabolic effects on parathyroid hormone receptors (PTHRs), located on osteoblast cells. However, the bioavailability of PTH for bone cells is restricted by the short half-life of PTH and the widespread distribution of PTHRs in non-skeletal tissues. To impart affinity for mineralized bone surfaces, bisphosphonate (BP)-mediated PTH analogues were synthesized, characterized, and evaluated in vitro and in vivo. The successful synthesis of PTH-PEG-BP was identified on MALDI-ToF mass spectra; bone-targeting potential was evaluated by hydroxyapatite binding test; and receptor bioactivity was assessed in UMR-106 (rat osteosarcoma) cells that constitutively express PTHRs. Therapeutic efficacy was evaluated using ovariectomized rats that remained untreated for 8\u00a0weeks to allow development of osteopenia. Those rats then received daily subcutaneous injections of PTH-PEG-BP, thiol-BP vehicle, or unmodified PTH, and compared to sham-operated healthy rats at 0, 4, 8, 12, and 16\u00a0weeks. In vivo micro-CT was conducted on the proximal tibial metaphysis to measure microstructural bone parameters, and new bone formation was detected using dynamic labeling. Bone strength was assessed using three-point bending mechanical testing. Our study determined that PTH-PEG-BP conjugates significantly enhanced PTH targeting to the bone matrix while retaining full PTH bioactivity. Moreover, PTH-PEG-BP conjugates significantly increased trabecular bone quality, anabolic bone formation, and improved bone strength over systemically administered PTH alone. We highlight the promise of a novel class of bone-targeting anabolic compound for the treatment of osteoporosis and related bone disorders."
+    },
+    "28855340": {
+      "pmid": "28855340",
+      "first_author": "Chen M",
+      "authors_top3": "Chen M, Liang J, Ji H",
+      "journal": "Proc Natl Acad Sci U S A",
+      "year": "2017",
+      "vol": "114",
+      "pages": "10208-10213",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, U.S. Gov't, Non-P.H.S."
+      ],
+      "title": "CDK8/19 Mediator kinases potentiate induction of transcription by NF\u03baB.",
+      "abstract": "The nuclear factor-\u03baB (NF\u03baB) family of transcription factors has been implicated in inflammatory disorders, viral infections, and cancer. Most of the drugs that inhibit NF\u03baB show significant side effects, possibly due to sustained NF\u03baB suppression. Drugs affecting induced, but not basal, NF\u03baB activity may have the potential to provide therapeutic benefit without associated toxicity. NF\u03baB activation by stress-inducible cell cycle inhibitor p21 was shown to be mediated by a p21-stimulated transcription-regulating kinase CDK8. CDK8 and its paralog CDK19, associated with the transcriptional Mediator complex, act as coregulators of several transcription factors implicated in cancer; CDK8/19 inhibitors are entering clinical development. Here we show that CDK8/19 inhibition by different small-molecule kinase inhibitors or shRNAs suppresses the elongation of NF\u03baB-induced transcription when such transcription is activated by p21-independent canonical inducers, such as TNF\u03b1. On NF\u03baB activation, CDK8/19 are corecruited with NF\u03baB to the promoters of the responsive genes. Inhibition of CDK8/19 kinase activity suppresses the RNA polymerase II C-terminal domain phosphorylation required for transcriptional elongation, in a gene-specific manner. Genes coregulated by CDK8/19 and NF\u03baB include IL8, CXCL1, and CXCL2, which encode tumor-promoting proinflammatory cytokines. Although it suppressed newly induced NF\u03baB-driven transcription, CDK8/19 inhibition in most cases had no effect on the basal expression of NF\u03baB-regulated genes or promoters; the same selective regulation of newly induced transcription was observed with other transcription signals potentiated by CDK8/19. This selective role of CDK8/19 identifies these kinases as mediators of transcriptional reprogramming, a key aspect of development and differentiation as well as pathological processes."
+    },
+    "30793301": {
+      "pmid": "30793301",
+      "first_author": "Amirhosseini M",
+      "authors_top3": "Amirhosseini M, Bernhardsson M, L\u00e5ng P",
+      "journal": "J Cell Physiol",
+      "year": "2019",
+      "vol": "234",
+      "pages": "16503-16516",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Cyclin-dependent kinase 8/19 inhibition suppresses osteoclastogenesis by downregulating RANK and promotes osteoblast mineralization and cancellous bone healing.",
+      "abstract": "Cyclin-dependent kinase 8 (CDK8) is a mediator complex-associated transcriptional regulator that acts depending on context and cell type. While primarily under investigation as potential cancer therapeutics, some inhibitors of CDK8-and its paralog CDK19-have been reported to affect the osteoblast lineage and bone formation. This study investigated the effects of two selective CDK8/19 inhibitors on osteoclastogenesis and osteoblasts in vitro, and further evaluated how local treatment with a CDK8/19 inhibitor affects cancellous bone healing in rats. CDK8/19 inhibitors did not alter the proliferation of neither mouse bone marrow-derived macrophages (BMMs) nor primary mouse osteoblasts. Receptor activator of nuclear factor \u03ba\u0392 (NF-\u03baB) ligand (RANKL)-induced osteoclastogenesis from mouse BMMs was suppressed markedly by inhibition of CDK8/19, concomitant with reduced tartrate-resistant acid phosphatase (TRAP) activity and C-terminal telopeptide of type I collagen levels. This was accompanied by downregulation of PU.1, RANK, NF-\u03baB, nuclear factor of activated T-cells 1 (NFATc1), dendritic cell-specific transmembrane protein (DC-STAMP), TRAP, and cathepsin K in RANKL-stimulated BMMs. Downregulating RANK and its downstream signaling in osteoclast precursors enforce CDK8/19 inhibitors as anticatabolic agents to impede excessive osteoclastogenesis. In mouse primary osteoblasts, CDK8/19 inhibition did not affect differentiation but enhanced osteoblast mineralization by promoting alkaline phosphatase activity and downregulating osteopontin, a negative regulator of mineralization. In rat tibiae, a CDK8/19 inhibitor administered locally promoted cancellous bone regeneration. Our data indicate that inhibitors of CDK8/19 have the potential to develop into therapeutics to restrict osteolysis and enhance bone regeneration."
+    },
+    "31036625": {
+      "pmid": "31036625",
+      "first_author": "Takeuchi T",
+      "authors_top3": "Takeuchi T, Tanaka Y, Soen S",
+      "journal": "Ann Rheum Dis",
+      "year": "2019",
+      "vol": "78",
+      "pages": "899-907",
+      "pub_types": [
+        "Clinical Trial, Phase III",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Effects of the anti-RANKL antibody denosumab on joint structural damage in patients with rheumatoid arthritis treated with conventional synthetic disease-modifying antirheumatic drugs (DESIRABLE study): a randomised, double-blind, placebo-controlled phase 3 trial.",
+      "abstract": "To evaluate the efficacy of denosumab in suppressing joint destruction when added to conventional synthetic disease-modifying antirheumatic drug (csDMARD) therapy in patients with rheumatoid arthritis (RA). This was a multi-centre, randomised, double-blind, parallel-group, placebo-controlled phase 3 study in Japan. Patients with RA aged \u226520 years receiving csDMARDs were randomly assigned (1:1:1) to denosumab 60 mg every 3 months (Q3M), denosumab 60 mg every 6 months (Q6M) or placebo. The change in the modified total Sharp score (mTSS) and effect on bone mineral density (BMD) at 12 months was evaluated. In total, 654 patients received the trial drugs. Denosumab groups showed significantly less progression of joint destruction. The mean changes in the mTSS at 12 months were 1.49 (95% CI 0.99 to 1.99) in the placebo group, 0.99 (95% CI 0.49 to 1.49) in the Q6M group (p=0.0235) and 0.72 (95% CI 0.41 to 1.03) in the Q3M group (p=0.0055). The mean changes in bone erosion score were 0.98 (95% CI 0.65 to 1.31) in the placebo group, 0.51 (95% CI 0.22 to 0.80) in the Q6M group (p=0.0104) and 0.22 (95% CI 0.09 to 0.34) in the Q3M group (p=0.0001). No significant between-group difference was observed in the joint space narrowing score. The per cent change in lumbar spine (L1-L4) BMD in the placebo, Q6M and Q3M groups were -1.03%, 3.99% (p<0.0001) and 4.88% (p<0.0001). No major differences were observed among safety profiles. Denosumab inhibits the progression of joint destruction, increases BMD and is well tolerated in patients with RA taking csDMARD."
+    },
+    "31552016": {
+      "pmid": "31552016",
+      "first_author": "Guo Z",
+      "authors_top3": "Guo Z, Wang G, Lv Y",
+      "journal": "Front Immunol",
+      "year": "2019",
+      "vol": "10",
+      "pages": "1988",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Inhibition of Cdk8/Cdk19 Activity Promotes Treg Cell Differentiation and Suppresses Autoimmune Diseases.",
+      "abstract": "Foxp3 expressing regulatory T (Treg) cells, as the central negative regulator of adaptive immune system, are essential to suppress immune response and maintain immune homeostasis. However, the function of Treg cells is frequently compromised in autoimmunity and hyper-activated in infections and tumor microenvironments. Thus, manipulating Treg cells becomes a promising therapeutic strategy for treating various diseases. Here we reported that inhibition of Cdk8/Cdk19 activity by small molecule inhibitors CCT251921 or Senexin A greatly promoted the differentiation of Treg cells and the expression of Treg signature genes, such as Foxp3, CTLA4, PD-1, and GITR. Mechanistically, we found that the augmented Treg cell differentiation was due to sensitized TGF-\u03b2 signaling by Cdk8/Cdk19 inhibition, which was associated with attenuation of IFN-\u03b3-Stat1 signaling and enhancement of phosphorylated Smad2/3. Importantly, treatment with Cdk8/Cdk19 inhibitor CCT251921 significantly increased Treg population and ameliorated autoimmune symptoms in an experimental autoimmune encephalomyelitis (EAE) model. Taken together, our study reveals a novel role of Cdk8/Cdk19 in Treg cell differentiation and provides a potential target for Treg cell based therapeutics."
+    },
+    "31653719": {
+      "pmid": "31653719",
+      "first_author": "Akamatsu M",
+      "authors_top3": "Akamatsu M, Mikami N, Ohkura N",
+      "journal": "Sci Immunol",
+      "year": "2019",
+      "vol": "4",
+      "pages": "",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Conversion of antigen-specific effector/memory T cells into Foxp3-expressing Treg cells by inhibition of CDK8/19.",
+      "abstract": "A promising way to restrain hazardous immune responses, such as autoimmune disease and allergy, is to convert disease-mediating T cells into immunosuppressive regulatory T (Treg) cells. Here, we show that chemical inhibition of the cyclin-dependent kinase 8 (CDK8) and CDK19, or knockdown/knockout of the CDK8 or CDK19 gene, is able to induce Foxp3, a key transcription factor controlling Treg cell function, in antigen-stimulated effector/memory as well as na\u00efve CD4+ and CD8+ T cells. The induction was associated with STAT5 activation, independent of TGF-\u03b2 action, and not affected by inflammatory cytokines. Furthermore, in vivo administration of a newly developed CDK8/19 inhibitor along with antigen immunization generated functionally stable antigen-specific Foxp3+ Treg cells, which effectively suppressed skin contact hypersensitivity and autoimmune disease in animal models. The results indicate that CDK8/19 is physiologically repressing Foxp3 expression in activated conventional T cells and that its pharmacological inhibition enables conversion of antigen-specific effector/memory T cells into Foxp3+ Treg cells for the treatment of various immunological diseases."
+    },
+    "31987472": {
+      "pmid": "31987472",
+      "first_author": "Chen R",
+      "authors_top3": "Chen R, Hao Z, Chen X",
+      "journal": "Neuropeptides",
+      "year": "2020",
+      "vol": "80",
+      "pages": "102022",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Neuropeptide Y enhances proliferation and chondrogenic differentiation of ATDC5 cells.",
+      "abstract": "In recent years, emerging evidence has illustrated the indispensable role of sympathetic neurotransmitters and their receptors in cartilage mediation. The presence of neuropeptide Y (NPY)-positive sympathetic nerve fibres in cartilage and NPY-secretion function in chondrocytes raises the possibility of NPY directly regulating the function of chondrocytes. Therefore, this study intended to evaluate the effect of NPY and its receptors on the proliferation and chondrogenic differentiation of ATDC5 cells. Results showed NPY, especially at a concentration of 10-10\u00a0M, to significantly enhance proliferation of ATDC5 cells. Moreover, NPY effectively facilitated early chondrogenesis and late hypertrophy/mineralisation of ATDC5 cells via Y1 receptor signalling, rather than via Y2 receptor signalling. Taken together, the results help us to understand how NPY and its receptors affect the function of chondrocytes."
+    },
+    "32101625": {
+      "pmid": "32101625",
+      "first_author": "Kang X",
+      "authors_top3": "Kang X, Qian Z, Liu J",
+      "journal": "J Bone Miner Res",
+      "year": "2020",
+      "vol": "35",
+      "pages": "1375-1384",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Neuropeptide Y Acts Directly on Cartilage Homeostasis and Exacerbates Progression of Osteoarthritis Through NPY2R.",
+      "abstract": "Neuropeptide Y (NPY) is known to regulate bone homeostasis; however, its functional role as a risk factor during osteoarthritis (OA) remains elusive. In this study, we aim to investigate the direct effect of NPY on degradation of cartilage and progression of OA and explore the molecular events involved. NPY was overexpressed in human OA cartilage accompanied with increased expression of NPY1 receptor (NPY1R) and NPY2 receptor (NPY2R). Stressors such as cold exposure resulted in the peripheral release of NPY from sympathetic nerves, which in turn promoted upregulation of NPY and NPY2R in articular cartilage in vivo. Intra-articular administration of NPY significantly promoted chondrocyte hypertrophy and cartilage matrix degradation, with a higher OARSI score than that of control mice, whereas inhibition of NPY2R but not NPY1R with its specific antagonist remarkably ameliorated NPY-mediated effects. Moreover, NPY activated mTORC1 pathway in articular chondrocytes, whereas the administration of rapamycin (an mTORC1 inhibitor) in vitro abrogated NPY-mediated effects. Mechanistically, mTORC1 downstream kinase S6K1 interacted with and phosphorylated SMAD1/5/8 and promoted SMAD4 nuclear translocation, resulting in upregulation of Runx2 expression to promote chondrocyte hypertrophy and cartilage degradation. In conclusion, our findings provided the direct evidence and the crucial role of NPY in cartilage homeostasis. \u00a9 2020 American Society for Bone and Mineral Research."
+    },
+    "32956652": {
+      "pmid": "32956652",
+      "first_author": "Anderegg MA",
+      "authors_top3": "Anderegg MA, Albano G, Hanke D",
+      "journal": "Kidney Int",
+      "year": "2021",
+      "vol": "99",
+      "pages": "350-363",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "The sodium/proton exchanger NHA2 regulates blood pressure through a WNK4-NCC dependent pathway in the kidney.",
+      "abstract": "NHA2 is a sodium/proton exchanger associated with arterial hypertension in humans, but the role of NHA2 in kidney function and blood pressure homeostasis is currently unknown. Here we show that NHA2 localizes almost exclusively to distal convoluted tubules in the kidney. NHA2 knock-out mice displayed reduced blood pressure, normocalcemic hypocalciuria and an attenuated response to the thiazide diuretic hydrochlorothiazide. Phosphorylation of the thiazide-sensitive sodium/chloride cotransporter NCC and its upstream activating kinase Ste20/SPS1-related proline/alanine rich kinase (SPAK), as well as the abundance of with no lysine kinase 4 (WNK4), were significantly reduced in the kidneys of NHA2 knock-out mice. In\u00a0vitro experiments recapitulated these findings and revealed increased WNK4 ubiquitylation and enhanced proteasomal WNK4 degradation upon loss of NHA2. The effect of NHA2 on WNK4 stability was dependent from the ubiquitylation pathway protein Kelch-like 3 (KLHL3). More specifically, loss of NHA2 selectively attenuated KLHL3 phosphorylation and blunted protein kinase A- and protein kinase C-mediated decrease of WNK4 degradation. Phenotype analysis of NHA2/NCC double knock-out mice supported the notion that NHA2 affects blood pressure homeostasis by a kidney-specific and NCC-dependent mechanism. Thus, our data show that NHA2 as a critical component of the WNK4-NCC pathway and is a novel regulator of blood pressure homeostasis in the kidney."
+    },
+    "35108359": {
+      "pmid": "35108359",
+      "first_author": "Haas M",
+      "authors_top3": "Haas M, Caron G, Chatonnet F",
+      "journal": "Blood",
+      "year": "2022",
+      "vol": "139",
+      "pages": "2316-2337",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "PIM2 kinase has a pivotal role in plasmablast generation and plasma cell survival, opening up novel treatment options in myeloma.",
+      "abstract": "The differentiation of B cells into plasmablasts (PBs) and then plasma cells (PCs) is associated with extensive cell reprogramming and new cell functions. By using specific inhibition strategies (including a novel morpholino RNA antisense approach), we found that early, sustained upregulation of the proviral integrations of Moloney virus 2 (PIM2) kinase is a pivotal event during human B-cell in\u00a0vitro differentiation and then continues in mature normal and malignant PCs in the bone marrow. In particular, PIM2 sustained the G1/S transition by acting on CDC25A and p27Kip1 and hindering caspase 3-driven apoptosis through BAD phosphorylation and cytoplasmic stabilization of p21Cip1. In PCs, interleukin-6 triggered PIM2 expression, resulting in antiapoptotic effects on which malignant PCs were particularly dependent. In multiple myeloma, pan-PIM and myeloid cell leukemia-1 (MCL1) inhibitors displayed synergistic activity. Our results highlight a cell-autonomous function that links kinase activity to the newly acquired secretion ability of the PBs and the adaptability observed in both normal and malignant PCs. These findings should finally prompt the reconsideration of PIM2 as a therapeutic target in multiple myeloma."
+    },
+    "35456517": {
+      "pmid": "35456517",
+      "first_author": "Zhan W",
+      "authors_top3": "Zhan W, Chen L, Liu H",
+      "journal": "Genes (Basel)",
+      "year": "2022",
+      "vol": "13",
+      "pages": "",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Pcsk6 Deficiency Promotes Cardiomyocyte Senescence by Modulating Ddit3-Mediated ER Stress.",
+      "abstract": "Cardiac aging is a critical determinant of cardiac dysfunction, which contributes to cardiovascular disease in the elderly. Proprotein convertase subtilisin/kexin 6 (PCSK6) is a proteolytic enzyme important for the maintenance of cardiac function and vascular homeostasis. To date, the involvement of PCSK6 in cardiac aging remains unknown. Here we report that PCSK6 expression decreased in the hearts of aged mice, where high levels cyclin dependent kinase inhibitor 2A (P16) and cyclin dependent kinase inhibitor 1A (P21) (senescence markers) were observed. Moreover, PCSK6 protein expression was significantly reduced in senescent rat embryonic cardiomyocytes (H9c2) induced by D-galactose. Pcsk6 knockdown in H9c2 cells increased P16 and P21 expression levels and senescence-associated beta-galactosidase activity. Pcsk6 knockdown also impaired cardiomyocyte function, as indicated by increased advanced glycation end products, reactive oxygen species level, and apoptosis. Overexpression of PCSK6 blunted the senescence phenotype and cellular dysfunction. Furthermore, RNA sequencing analysis in Pcsk6-knockdown H9c2 cells identified the up-regulated DNA-damage inducible transcript 3 (Ddit3) gene involved in endoplasmic reticulum (ER) protein processing. Additionally, DDIT3 protein levels were remarkably increased in aged mouse hearts. In the presence of tunicamycin, an ER stress inducer, DDIT3 expression increased in Pcsk6-deficient H9c2 cells but reduced in PCSK6-overexpressing cells. In conclusion, our findings indicate that PCSK6 modulates cardiomyocyte senescence possibly via DDIT3-mediated ER stress."
+    },
+    "36145378": {
+      "pmid": "36145378",
+      "first_author": "Khajeh Pour S",
+      "authors_top3": "Khajeh Pour S, Ranjit A, Summerill EL",
+      "journal": "Pharmaceuticals (Basel)",
+      "year": "2022",
+      "vol": "15",
+      "pages": "",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Anti-Inflammatory Effects of Ang-(1-7) Bone-Targeting Conjugate in an Adjuvant-Induced Arthritis Rat Model.",
+      "abstract": "Rheumatoid arthritis (RA) is a chronic inflammatory condition of synovial joints that causes disability and systemic complications. Ang-(1-7), one of the main peptides in the renin-angiotensin (Ang) system (RAS), imposes its protective effects through Mas receptor (MasR) signaling. It has a short half-life, limiting its feasibility as a therapeutic agent. In this study, we evaluated the anti-inflammatory effects of Ang-(1-7)'s novel and stable conjugate (Ang. Conj.) by utilizing its affinity for bone through bisphosphonate (BP) moiety in an adjuvant-induced arthritis (AIA) rat model. The rats received subcutaneous injections of vehicle, plain Ang-(1-7), or an equivalent dose of Ang. Conj. The rats' body weights, paws, and joints' diameters were measured thrice weekly. After 14 days, the rats were euthanized, and the blood and tissue samples were harvested for further analysis of nitric oxide (NO) and RAS components' gene and protein expression. The administration of Ang. Conj. reduced body weight loss, joint edema, and serum NO. Moreover, the Ang. Conj. treatment significantly reduced the classical arm components at peptide, enzyme, and receptor levels while augmenting them for the protective arm. The results of this study introduce a novel class of bone-targeting natural peptides for RA caused by an inflammation-induced imbalance in the activated RAS. Our results indicate that extending the half-life of Ang-(1-7) augments the RAS protective arm and exerts enhanced therapeutic effects in the AIA model in rats."
+    },
+    "39674288": {
+      "pmid": "39674288",
+      "first_author": "Sadamori K",
+      "authors_top3": "Sadamori K, Kubo T, Yoshida T",
+      "journal": "Biochim Biophys Acta Mol Basis Dis",
+      "year": "2025",
+      "vol": "1871",
+      "pages": "167626",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "CDK8 inhibitor KY-065 rescues skeletal abnormalities in achondroplasia model mice.",
+      "abstract": "Cyclin-dependent kinase 8 (CDK8) is a transcription-related CDK family member implicated in the regulation of bone homeostasis, and we recently demonstrated that our internally developed CDK8 inhibitor KY-065 can prevent postmenopausal osteoporosis in a mouse model. Achondroplasia (ACH), the most common form of genetic dwarfism in humans, is caused by a gain-of-function mutation in fibroblast growth factor receptor 3 (FGFR3), a receptor tyrosine kinase that activates downstream mitogen-activated protein kinase (MAPK) and signal transducer and activator of transcription (STAT) signaling pathways. The first precision drug approved for the treatment of ACH in children, the C-type natriuretic peptide analog vosoritide, antagonizes the MAPK pathway, while there are currently no effective and safe medications targeting the STAT1 pathway. Here, we demonstrate that KY-065 rescues impaired chondrogenesis and stunted long bone growth in the Fgfr3Ach mouse model of ACH. KY-065 inhibited CDK8 with high affinity in vitro by competing with ATP. The CDK8 expression and STAT1Ser727 phosphorylation were upregulated in chondrocytes isolated from ACH model mice, and KY-065 repressed its phosphorylation and restored normal chondrogenic differentiation without affecting MAPK activation. Moreover, daily administration of 10\u00a0mg/kg KY-065 to Fgfr3Ach mice (yielding a peak concentration of 22.0\u00a0\u00b1\u00a01.47\u00a0\u03bcM in plasma) resulted in significant elongation of long bone and improved growth plate cytoarchitecture. Collectively, these findings identify the CDK8 in chondrocytes as a potential therapeutic target for ACH and KY-065 as a promising candidate drug treatment for this debilitating skeletal disease."
+    },
+    "39805602": {
+      "pmid": "39805602",
+      "first_author": "Ando M",
+      "authors_top3": "Ando M, Kawai S, Morishita K",
+      "journal": "Chem Pharm Bull (Tokyo)",
+      "year": "2025",
+      "vol": "73",
+      "pages": "25-38",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Synthesis and Structure-Activity Relationships of Novel Benzofuran Derivatives with Osteoblast Differentiation-Promoting Activity.",
+      "abstract": "Osteoporosis is caused by an imbalance between bone resorption and formation, which decreases bone mass and strength and increases the risk of fracture. Therefore, osteoporosis is treated with oral resorption inhibitors, such as bisphosphonates, and parenteral osteogenic drugs, including parathyroid hormone and antisclerostin antibodies. However, orally active osteogenic drugs have not yet been developed. In the present study, to find novel candidates for oral osteogenic drugs, various benzofuran derivatives were synthesized and their effects on osteoblast differentiation were examined in mouse mesenchymal stem cells (ST2 cells). Among the compounds tested, 3-{4-[2-(2-isopropoxyethoxy)ethoxy]phenyl}benzofuran-5-carboxamide (23d) exhibited potent osteoblast differentiation-promoting activity, estimated as EC200 for increasing alkaline phosphatase activity, and good oral absorption in female rats, resulting in high Cmax/EC200. Dual-energy X-ray absorptiometry scanning revealed that 23d at 10\u2009mg/kg/d for 8 weeks increased femoral bone mineral density in ovariectomized rats with an elevation in plasma bone-type alkaline phosphatase activity, and micro-computed tomography showed that it increased bone volume, mineral contents, and strength in femoral diaphysis cortical, but not trabecular bone during the experiment period. 23d potently inhibited cyclin-dependent kinase 8 (CDK8) activity, suggesting that its osteoblastogenic activity is mediated by the suppression of CDK8, as previously reported for diphenylether derivatives. In conclusion, the structure-activity relationships of novel benzofuran derivatives were clarified and 3,5-disubstituted benzofuran was identified as a useful scaffold for orally active osteogenic compounds. Compound 23d exhibited potent osteoblastogenic activity through CDK8 inhibition and osteogenic effects in ovariectomized rats, indicating its potential as an orally active anti-osteoporotic drug."
+    },
+    "40000906": {
+      "pmid": "40000906",
+      "first_author": "Xu X",
+      "authors_top3": "Xu X, Xu P, Shen G",
+      "journal": "Cell Mol Immunol",
+      "year": "2025",
+      "vol": "22",
+      "pages": "418-436",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Targeting macrophage polarization by inhibiting Pim2 alleviates inflammatory arthritis via metabolic reprogramming.",
+      "abstract": "Macrophage polarization and energy metabolic reprogramming play pivotal roles in the onset and progression of inflammatory arthritis. Moreover, although previous studies have reported that the proviral integration of Moloney virus 2 (Pim2) kinase is involved in various cancers through the mediation of aerobic glycolysis in cancer cells, its role in inflammatory arthritis remains unclear. In this study, we demonstrated that multiple metabolic enzymes are activated upon Pim2 upregulation during M1 macrophage polarization. Specifically, Pim2 directly phosphorylates PGK1-S203, PDHA1-S300, and PFKFB2-S466, thereby promoting glycolytic reprogramming. Pim2 expression was elevated in macrophages from patients with inflammatory arthritis and collagen-induced arthritis (CIA) model mice. Conditional knockout of Pim2 in macrophages or administration of the Pim2 inhibitor HJ-PI01 attenuated arthritis development by inhibiting M1 macrophage polarization. Through molecular docking and dynamic simulation, bexarotene was identified as an inhibitor of Pim2 that inhibits glycolysis and downstream M1 macrophage polarization, thereby mitigating the progression of inflammatory arthritis. For targeted treatment, neutrophil membrane-coated bexarotene (Bex)-loaded PLGA-based nanoparticles (NM@NP-Bex) were developed to slow the progression of inflammatory arthritis by suppressing the polarization of M1 macrophages, and these nanoparticles (NPs) exhibited superior therapeutic effects with fewer side effects. Taken together, the results of our study demonstrated that targeting Pim2 inhibition could effectively alleviate inflammatory arthritis via glycolysis inhibition and reversal of the M1/M2 macrophage imbalance. NM@NPs loaded with bexarotene could represent a promising targeted strategy for the treatment of inflammatory arthritis."
+    },
+    "40336986": {
+      "pmid": "40336986",
+      "first_author": "Barra L",
+      "authors_top3": "Barra L, Saunders S, Mangion M",
+      "journal": "J Transl Autoimmun",
+      "year": "2025",
+      "vol": "10",
+      "pages": "100287",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Identification of autoantibodies targeting citrullinated CLEC12A in rheumatoid arthritis patients.",
+      "abstract": "Rheumatoid arthritis is an autoimmune disease characterized by anti-citrullinated protein antibodies (ACPA). The pathogenic and protective roles of ACPA of distinct specificities are emerging and remains poorly understood. Thus, it is crucial to define the range of ACPA specificities and determine their contribution to disease and their potential clinical relevance. Since extracellular citrullination occurs in RA, we investigated whether autoantibodies in RA patients bind a citrullinated form of the cell-surface receptor CLEC12A that is expressed on neutrophils, the most abundant leukocyte in inflamed joints. We generated a FLAG-tagged, recombinant form of the extracellular portion of human CLEC12A. After purification, the tag was removed prior to citrullination by PAD2 that was confirmed by mass spectrometry. We developed an ELISA for citrullinated CLEC12A to screen for seropositivity in sera of 68 RA patients and 36 healthy controls. Potential associations between these autoantibodies and clinical variables were determined. In our cohort, 40\u00a0% of RA patients were positive for anti-citrullinated CLEC12A autoantibodies. Those seropositive patients were younger than RA patients that tested negative for these autoantibodies (p\u00a0=\u00a00.0058). Most patients had antibodies to multiple citrullinated and homocitrullinated antigens; 17\u00a0% of patients negative for other ACPA were positive for anti-citrullinated CLEC12A autoantibodies. This is the first report of seropositivity towards citrullinated CLEC12A in RA patients. A validation cohort will confirm our findings and identify additional correlations between these autoantibodies and clinical parameters. Citrullination may be a mechanism through which CLEC12A's inhibitory function is altered to exacerbate inflammation in RA. Identifying citrullinated neoantigens advances our understanding of the diverse molecular mechanisms that contribute to RA pathogenesis."
+    },
+    "40864862": {
+      "pmid": "40864862",
+      "first_author": "Varlamova EA",
+      "authors_top3": "Varlamova EA, Kirukhina TA, Isagulieva AK",
+      "journal": "Mol Biol (Mosk)",
+      "year": "2025",
+      "vol": "59",
+      "pages": "469-484",
+      "pub_types": [
+        "English Abstract",
+        "Journal Article"
+      ],
+      "title": "[CDK8/19 in Stress Response in Mouse Embryonic Fibroblast Model].",
+      "abstract": "Transcriptional cyclin-dependent kinases 8 and 19 (CDK8 and CDK19) are enzymatic components of the Mediator complex. CDK19 is presumably a minor paralog of CDK8 and is thought to compensate for lack of CDK8 in certain cases, but evidence for unique functions of the two kinases remains sporadic. Experiments with tumor cell lines have yielded the vast majority of information on the role and mechanisms of action of the kinases, and the results might be irrelevant because of the changes accumulated by tumor cells. Mice with an inducible Cdk8 knockout and a constitutive Cdk19 knockout (Cdk8^( fl/fl)/Cdk19^(-/-)/ Rosa26/Cre/ER^(T2)) were therefore engineered for the first time to study the joint role of CDK8 and CDK19 in the while organism and primary cell cultures. The mice were used to obtain Cdk19^(-/-) mouse embryonic fibroblasts (MEFs) in which a Cdk8 knockout could be induced with 4-hydroxytamoxifen (4-OHT). Unlike most tumor cells, MEFs were sensitive to CDK8/19 inhibition and knockout: the inhibition led to significant cell death within 5 days, while the knockout decreased the cell proliferation rate. RNA sequencing revealed alterations in the Wnt signaling pathway, cytokine response, and osteoclast differentiation in Cdk8/Cdk19 knockout MEFs. Expression of genes associated with steroidogenesis was lower, consistent with earlier data. Changes associated with the cytoskeleton, adipogenic differentiation, osteogenic differentiation, cell adhesion, extracellular matrix formation, and mitochondrial biogenesis were described for the first time. Studies of the stress responses in MEFs showed that responses to DNA damage from X-ray irradiation and to serum stimulation after starvation were also mediated by CDK8/19 and were significantly reduced in Cdk8/Cdk19 knockout cells."
+    },
+    "41115147": {
+      "pmid": "41115147",
+      "first_author": "Wang X",
+      "authors_top3": "Wang X, Luo F, Miao G",
+      "journal": "Clin Transl Med",
+      "year": "2025",
+      "vol": "15",
+      "pages": "e70496",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Loss of Brd4 alleviates pathological bone loss via Slc9b2 suppression in osteoclastogenesis.",
+      "abstract": "Epigenetic regulation plays a crucial role in skeletal degenerative diseases, including osteoporosis. As an epigenetic reader, bromodomain protein 4 (Brd4) is known as a key driver of gene activation; however, its role in maintaining skeletal homeostasis remains largely unknown. We examined Brd4 expression in bone specimens from osteoporotic patients and mouse models, and generated two types of Brd4 conditional knockout mice using Lyz2-Cre and Ctsk-Cre systems. Bone mass, osteoclast differentiation, and metabolic activity were assessed under physiological and pathological conditions, including ovariectomy and lipopolysaccharide (LPS) challenge. Mechanistic analyses were performed using transcriptomic screening, gene overexpression, and pharmacological interventions. Brd4 expression was markedly elevated in bones from osteoporotic patients and mice compared with normal controls. Deletion of Brd4 increased basal bone mass and prevented bone loss induced by ovariectomy or LPS, primarily by suppressing osteoclastogenesis through inhibition of glycolysis. Unbiased screening identified solute carrier family 9 member B2 (Slc9b2) as a downstream effector of Brd4. Overexpression of Slc9b2 partially rescued the impaired osteoclastogenesis caused by Brd4 depletion. Moreover, phosphatidylserine-containing nanoliposomes loaded with Brd4-targeting PROTACs (e.g., dBET6) effectively suppressed osteoclastogenesis and alleviated pathological bone loss. Brd4 serves as a crucial regulator of osteoclast metabolism and differentiation. Targeting Brd4 represents a promising therapeutic strategy for the prevention and treatment of osteoporosis and pathological bone loss. Brd4 is highly expressed in osteoporotic patients and animals. Brd4 is crucial for glycolysis-mediated OC differentiation. The loss of Brd4 in bone marrow monocytes or osteoclasts increases basal bone mass and prevents pathological bone loss. Slc9b2 is a novel target of Brd4 in mediating osteoclastogenesis. Targeting Brd4 by dBET6@PSLs could alleviate osteoporosis progression."
+    },
+    "41123539": {
+      "pmid": "41123539",
+      "first_author": "Kolodziejczyk A",
+      "authors_top3": "Kolodziejczyk A, Liu S, Strobel F",
+      "journal": "Cell Cycle",
+      "year": "2025",
+      "vol": "24",
+      "pages": "619-637",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "title": "Transcriptional cyclin-dependent kinases Cdk8 and Cdk19 are required for normal macrophage differentiation.",
+      "abstract": "Cyclin-dependent kinases CDK8 and CDK19 together with their activating partner, cyclin C, regulate gene expression as a part of the Mediator complex and by phosphorylating DNA sequence-specific transcription factors. Here, we investigated the in vivo requirement for Cdk8 and Cdk19 in hematopoiesis by generating double knockout (DKO) mice lacking Cdk8 and Cdk19 expression in hematopoietic cells. DKO mice displayed relatively normal hematopoiesis and largely unperturbed gene expression in the bone marrow, indicating that the Mediator kinases are not essential for the regulation of gene expression during hematopoiesis. However, DKO mice showed an expansion of splenic macrophages. Bone marrow-derived DKO macrophages displayed an increased expression levels of both M1-like and M2-like markers, altered cytokine secretion, deregulated gene expression, precocious cell cycle exit and impaired Fc-mediated phagocytosis. Our findings reveal a highly cell type-specific role of Cdk8/19 in gene transcription during hematopoiesis."
+    },
+    "41124283": {
+      "pmid": "41124283",
+      "first_author": "Mikami N",
+      "authors_top3": "Mikami N, Kawakami R, Sugimoto A",
+      "journal": "Sci Transl Med",
+      "year": "2025",
+      "vol": "17",
+      "pages": "eadr6049",
+      "pub_types": [
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "title": "Generating functionally stable and antigen-specific Treg cells from effector T cells for cell therapy of inflammatory diseases.",
+      "abstract": "One strategy for antigen-specific immunosuppression is to convert antigen-specific conventional T (Tconv) cells into Foxp3+ regulatory T (Treg) cells that are as stably suppressive as naturally occurring Treg (nTreg) cells. To achieve the conversion in vitro for mice and humans, we induced high Foxp3 expression in antigen- and interleukin-2 (IL-2)-stimulated Tconv cells by CDK8/19 inhibition. We further established Treg cell-specific epigenetic changes by depriving CD28 costimulation during in vitro Treg cell induction to specifically promote the expression of Treg cell signature genes, especially Foxp3. Repeating this process, with intermittent resting cultures containing IL-2 only, enabled efficient conversion of na\u00efve as well as effector/memory CD4+ Tconv cells, including T helper 1 (TH1), TH2, and TH17 cells, into Foxp3+ Treg cells. These induced Treg (iTreg) cells were similar to nTreg cells in transcription and epigenetic modification and were functionally and phenotypically stable in vivo. Moreover, they effectively suppressed inflammatory bowel disease and graft-versus-host disease in mouse models. Adoptive cell therapy with such effector/memory Tconv cell-derived, functionally stable, iTreg cells may represent a strategy to achieve antigen- and disease-specific treatment of immunological diseases."
+    },
+    "41288276": {
+      "pmid": "41288276",
+      "first_author": "Nakada T",
+      "authors_top3": "Nakada T, Mager DE",
+      "journal": "CPT Pharmacometrics Syst Pharmacol",
+      "year": "2026",
+      "vol": "15",
+      "pages": "e70151",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "B Cell Differentiation Model for Identifying Predictors of Responses to Rituximab-Mediated B Cell Depletion in Rheumatic Diseases.",
+      "abstract": "Rituximab (RTX), an anti-CD20 monoclonal antibody, has been used to treat autoimmune diseases such as rheumatoid arthritis (RA). However, variability in therapeutic response to RTX remains a challenge. Here, a systems model is developed to mimic B cell differentiation leading to antibody-secreting cells (ASCs), including plasmablasts (PBs) and plasma cells (PCs). The model features the localization of B cell subsets in the bone marrow and secondary lymphoid organs and incorporates the internalization process of the CD20-RTX complex. To reproduce clinical data from patients with RA receiving RTX and glucocorticoids, pharmacokinetic models for the drugs were built and respective pharmacodynamic profiles of CD19+ and CD20+ cells and PBs were well captured by optimizing model parameters, which were estimated with good precision. As ASCs are the primary source of pathogenic autoantibodies in RA, the extent and duration of ASC depletion were hypothesized as drivers of therapeutic response to RTX. Global sensitivity analyses identified the CD20-RTX binding affinity and elimination rate constant (i.e., Fc\u03b3-mediated degradation, internalization) as major determinants of both CD19+ cells and ASCs. The influence of baseline PBs and PCs on ASCs was also suggested, providing potential mechanisms underlying responder and non-responder variability. The model accurately reproduced the temporal changes in CD19+ cells after combination treatment with RTX and glucocorticoids suggesting successful model validation. This study provides a mechanistic framework and insights into key drivers of responses to CD20-depletion treatment using B cell dynamics as an indirect biomarker of clinical endpoints, which might ultimately improve therapeutic outcomes."
+    },
+    "41542094": {
+      "pmid": "41542094",
+      "first_author": "Liu S",
+      "authors_top3": "Liu S, Wu J, Lin Y",
+      "journal": "J Orthop Translat",
+      "year": "2025",
+      "vol": "55",
+      "pages": "146-158",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Neuropeptide Y1 receptor antagonist alleviated osteoarthritis by restoring chondrocyte autophagy through PI3K/AKT/mTOR signaling pathway.",
+      "abstract": "Osteoarthritis (OA) is a debilitating joint disorder affecting millions worldwide, characterized by progressive cartilage degradation and chronic pain. Emerging evidence suggests that neuropeptide Y (NPY) and its Y1 receptors are involved in OA pathogenesis, although the underlying molecular mechanisms remain poorly understood. This study investigates the role of NPY/Y1R signaling in OA progression through PI3K/AKT/mTOR-mediated regulation of chondrocyte autophagy. Human cartilage samples were collected from ten OA patients (3 male,7 female, 63-75 years old) undergoing total knee arthroplasty and graded using the Kellgren-Lawrence system. Primary chondrocytes were isolated from neonatal C57BL/6 mice and treated with NPY (0.01-5\u00a0\u03bcM) or interleukin-1\u03b2 (IL-1\u03b2, 10\u00a0ng/mL) to mimic OA-like degeneration. RNA sequencing (RNA-seq) and KEGG pathway analysis were performed to identify NPY-regulated signaling pathways. In vivo, OA was induced in 8-week-old male C57BL/6 mice via destabilization of the medial meniscus (DMM) or intra-articular injections of NPY (5\u00a0\u03bcM, every 4 weeks). Mice were treated with the Y1R antagonist (0.1\u00a0\u03bcM, weekly) or vehicle control. Pain behavior was assessed using von Frey filaments and CatWalk gait analysis. Cartilage degeneration was evaluated via histology (Safranin O/Fast Green, OARSI scoring), immunofluorescence (COLII, MMP13, LC3-II, p62), and micro-CT (subchondral bone remodeling, osteophyte formation). The activation status of the PI3K/AKT/mTOR pathway and autophagy-related markers was determined via Western blotting and immunofluorescence assays under both in vitro and in vivo conditions. NPY and Y1R expression were significantly elevated in human OA cartilage compared to normal tissue. In vitro, NPY (5\u00a0\u03bcM) suppressed chondrocyte proliferation, reduced COLII expression, and increased MMP13 production. RNA-seq revealed NPY-mediated activation of the PI3K/AKT/mTOR pathway and inhibition of autophagy-related genes. NPY treatment enhanced the phosphorylation levels of PI3K, AKT, and mTOR, while concurrently decreasing LC3II expression and increasing p62 accumulation. The Y1R antagonist reversed these effects, restoring autophagy and attenuating cartilage degradation. In vivo, NPY injections induced OA-like changes, including cartilage thinning, osteophyte formation, and mechanical allodynia. Y1R antagonist treatment mitigated these effects, improving gait parameters and reducing subchondral bone sclerosis. Immunofluorescence confirmed that Y1R inhibition decreased PI3K/AKT/mTOR signaling and enhanced autophagy in chondrocytes. This study demonstrates that NPY/Y1R signaling exacerbates OA progression through PI3K/AKT/mTOR-mediated suppression of chondrocyte autophagy. Pharmacological inhibition of Y1R emerges as a novel therapeutic strategy, effectively targeting both cartilage degeneration and pain, with potential disease-modifying effects on osteoarthritis progression. This study highlights the NPY Y1 receptor as a promising therapeutic target for OA by demonstrating its role in modulating chondrocyte autophagy via the PI3K/AKT/mTOR pathway. The results support the development of Y1R antagonists as novel OA therapeutics. This work bridges molecular discovery to potential clinical application, offering hope for a transformative approach to OA management."
+    },
+    "41770851": {
+      "pmid": "41770851",
+      "first_author": "Wang YM",
+      "authors_top3": "Wang YM, Zhou H, Leng SQ",
+      "journal": "Blood",
+      "year": "2026",
+      "vol": "147",
+      "pages": "2114-2131",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "CDK8/CDK19 inhibition restores T-cell homeostasis in primary immune thrombocytopenia.",
+      "abstract": "CD4+CD25+Foxp3+ regulatory T cells (Tregs) are pivotal negative regulators of the adaptive immune system. Abnormalities in the number and/or function of Tregs contribute to the pathogenesis of primary immune thrombocytopenia (ITP). Strategies aimed at modulating Tregs offer potential therapeutic opportunities for ITP management. In this study, we demonstrated that inhibition of cyclin-dependent kinase 8 (CDK8) and CDK19 activity by the small-molecule inhibitor AS2863619 (AS) robustly promoted the conversion of CD4+CD25- effector T cells (Teffs) into CD4+CD25+Foxp3+ Tregs, endowing the converted Tregs with lineage stability and potent suppressive capacity. Mechanistically, AS rapidly augmented STAT5 phosphorylation and subsequent Foxp3 induction. STAT5 blockade completely abrogated this effect, confirming that the Treg-promoting activity of AS was critically dependent on STAT5 signaling. In parallel, AS suppressed STAT3 phosphorylation under interleukin-6-driven conditions, thereby attenuating T helper 17 (Th17) polarization. These mechanistic findings were supported by global transcriptomic analysis, which revealed a profound transcriptional shift by broadly suppressing gene programs of Teff differentiation and function while simultaneously upregulating a robust signature characteristic of stable Tregs. Crucially, unbiased upstream analysis of these changes pinpointed STAT5, STAT3, and FOXP3 as the core transcription factors mediating the drug's effect. Functional metabolic analysis further revealed that AS mediated metabolic reprogramming in T cells by suppressing glycolysis, thereby providing the necessary metabolic adaptations for Treg conversion. In a murine model of active ITP, CDK8/CDK19 inhibition elevated Treg frequencies and ameliorated thrombocytopenia in a STAT5-dependent manner. Collectively, our study highlighted the therapeutic potential of CDK8/CDK19 inhibition in restoring immune homeostasis and managing ITP."
+    },
+    "42528559": {
+      "pmid": "42528559",
+      "first_author": "Huang YH",
+      "authors_top3": "Huang YH, Arana K, Rachimi S",
+      "journal": "medRxiv",
+      "year": "2026",
+      "vol": "",
+      "pages": "",
+      "pub_types": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "title": "Human GPR174 deficiency drives polyclonal lymphoproliferative disease via defects in T cell function.",
+      "abstract": "The X-linked G-protein coupled receptor GPR174 is highly expressed in T and B lymphocytes and has immunoregulatory roles in mice, but its function in humans is unknown. We describe a cohort of six individuals who have function-disrupting variants in GPR174 and a clinical phenotype of lymphadenopathy and autoimmunity. Histological analysis of two patient lymph nodes revealed necrotizing lymphadenitis and lymphoproliferation resembling Kikuchi-Fujimoto disease. In-depth analysis of three patients and related carriers revealed overaccumulation of CD8 terminally differentiated effector memory cells re-expressing CD45RA (TEMRA). Patient cells and GPR174-deficient CD8 T cells generated from controls showed less repression of proliferation by the GPR174 ligand lysophosphatidylserine (lysoPS) and an effector-biased gene expression program. GPR174-deficient CD4 T cells were resistant to lysoPS-mediated suppression of IL2 production. In mice, chronic viral infection led to over-accumulation of GPR174-deficient effector CD8 T cells. We describe an inborn error of immunity associated with dysregulated lymphocyte responses that we propose predisposes to exaggerated lymphoproliferation and autoimmunity following viral infection."
+    },
+    "42612877": {
+      "pmid": "42612877",
+      "first_author": "Huang W",
+      "authors_top3": "Huang W, Chen Y, Chen Y",
+      "journal": "Biochem Pharmacol",
+      "year": "2026",
+      "vol": "253",
+      "pages": "118372",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Neuropeptide Y regulates myocardial fibrosis via NPY1R/JAK2/STAT3 signaling pathway.",
+      "abstract": "The level of neuropeptide Y (NPY) is elevated during the pathological progression of heart failure (HF). However, the role and molecular mechanisms of NPY in cardiac fibrosis remain largely uninvestigated. NPY levels were found to be elevated in the serum and fibrotic rat heart tissues after myocardial infarction (MI). Whole-body knock-out NPY (NPY-KO) in rats ameliorated cardiac fibrosis, endothelial mesenchymal transition (EndMT) and cardiac dysfunction and reduced infarct size after myocardial infarction. In contrast, treatment with NPY in rats promoted cardiac fibrosis, EndMT and cardiac dysfunction. Additionally, NPY small interfering RNA (siRNA) in neonatal rat cardiac fibroblasts (CFs) and human coronary artery endothelial cells (HCAECs) reduced fibroblast activation and EndMT in response to TGF-\u03b21 stimulation, while NPY, when given separately, increased fibrotic responses and EndMT-like changes. Bioinformatics and proteome analysis showed that JAK2 (Janus Kinase 2) was mediated by NPY. Further investigation revealed that NPY significantly elevated the expression of NPY receptor Y1 (NPY1R), phosphorylated JAK2 (p-JAK2) and phosphorylated STAT3 (p-STAT3). NPY1R antagonist (BIBO3304) and JAK2/STAT3 inhibitor (WP1066) alleviated cardiac dysfunction, reduced cardiac fibrosis and mitigated EndMT-like changes in rats after NPY administration. Similarly, NPY promoted cell proliferation, collagen production, and EndMT in CFs and HCAECs, whereas BIBO3304 and WP1066 inhibited fibroblast activation and EndMT-like changes induced by NPY. These findings indicate that NPY drives cardiac fibrosis and cardiac dysfunction may be associated with the activation of the NPY1R/JAK2/STAT3 axis, making it a promising therapeutic target to suppress the progression of fibrotic responses."
+    },
+    "42637709": {
+      "pmid": "42637709",
+      "first_author": "Wells LM",
+      "authors_top3": "Wells LM, Keen JAC, Sharma A",
+      "journal": "Bone Res",
+      "year": "2026",
+      "vol": "14",
+      "pages": "",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "title": "Inhibition of cyclin-dependent kinase 8 modulates chondrocyte transition to hypertrophy and provides in vivo protection against spontaneous osteoarthritis.",
+      "abstract": "Chondrocyte hypertrophy is a key hallmark of osteoarthritis (OA) that drives a multitude of whole-joint disease processes. There are no approved disease-modifying pharmaceuticals in clinical use, emphasising the urgent need for innovative therapeutics. Screening of a focussed chemical library using a novel in vitro platform discovered that inhibition of CDK8/19 mediator kinases modulated chondrocyte behaviours with potential to limit OA hallmarks. Transcriptomic analysis of various chondrogenic cell populations revealed that CDK8/19-inhibitor treatment upregulated pro-anabolic/anti-catabolic markers, downregulated markers of hypertrophy and protected from IL1\u03b2-induced extracellular matrix degradation. CDK8 was also found to be upregulated in chondrocytes in vitro following IL1\u03b2 stimulation. This translated to human OA cartilage, where CDK8, MED12 and pSTAT1 were found to co-localise to cartilage lesions. Exposure to CDK8/19-inhibitor modified cell metabolism in hypertrophic chondrocytes and reduced inflammatory processes in THP-1-derived macrophages. CDK8/19-inhibitor treatment of the STR/Ort mouse corrected gait asymmetry and improved treadmill completion rates, whilst suppressing weight gain and serum OA biomarkers. Histological analyses of STR/Ort mouse knee joints revealed that in vivo CDK8/19-inhibitor treatment upregulated chondromodulin-1, matrillin-3 and enhanced proteoglycan deposition in the pericellular matrix of growth plate/articular cartilage. Micro computed tomography (\u00b5CT) showed that CDK8/19-inhibitor treatment modified chondrocyte endochondral behaviours to limit the number and density of mineralised growth plate bridges, which otherwise accumulate with age in STR/Ort mice. Collectively, these data highlight CDK8/19 inhibition as a promising disease-modifying strategy for targeting whole-joint disease in OA and, for the first time, show that CDK8/19 inhibition exerts pivotal control of multiple cellular processes that are crucial to endochondral ossification/OA."
+    }
+  }
+}
